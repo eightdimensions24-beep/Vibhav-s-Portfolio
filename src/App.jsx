@@ -8,6 +8,7 @@ import MediaModal from './components/MediaModal';
 import ExtensionsShowcaseModal from './components/ExtensionsShowcaseModal';
 import HeroSection from './sections/HeroSection';
 import MarqueeStrip from './sections/MarqueeStrip';
+import ShowreelSection from './sections/ShowreelSection';
 import SelectedWorkSection from './sections/SelectedWorkSection';
 import WebsiteProjectsSection from './sections/WebsiteProjectsSection';
 import MotionGraphicsSection from './sections/MotionGraphicsSection';
@@ -76,7 +77,9 @@ export default function App() {
         {/* 1. Primary Identity: Video Editor (Only portrait on the entire site) */}
         <HeroSection ready={heroReady} />
         <MarqueeStrip />
-        {/* 2. Video Editing & Curated Work (Primary Focus, Exact 01 -> 08 Order) */}
+        {/* 2. Dedicated Showreel Slot (45–60s Pending Upload) */}
+        <ShowreelSection />
+        {/* 3. Video Editing & Curated Work (Primary Focus, Exact 01 -> 09 Order) */}
         <SelectedWorkSection onOpenProject={handleOpenProject} />
         {/* 3. Selected Website Development Projects */}
         <WebsiteProjectsSection />

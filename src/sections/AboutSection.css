@@ -442,3 +442,148 @@
   font-size: 0.84rem;
   color: var(--color-grey-on-dark);
 }
+
+@media (max-width: 639px) {
+  .about-grid-clean {
+    gap: 1.5rem;
+  }
+
+  .about-story-col {
+    gap: 1rem;
+  }
+
+  .about-lead {
+    font-size: 1.16rem;
+    line-height: 1.35;
+  }
+
+  .about-paragraphs {
+    gap: 0.75rem;
+    font-size: 0.85rem;
+    line-height: 1.55;
+  }
+
+  .about-pill-row {
+    gap: 0.36rem;
+  }
+
+  .about-pill {
+    padding: 0.3rem 0.64rem;
+    font-size: 0.64rem;
+  }
+
+  .priority-ledger {
+    padding: 1rem;
+    gap: 0.25rem;
+    border-radius: 14px;
+  }
+
+  .priority-row {
+    grid-template-columns: 24px 1fr;
+    gap: 0.55rem;
+    padding-block: 0.6rem;
+  }
+
+  .priority-title {
+    font-size: 0.9rem;
+  }
+
+  .priority-desc {
+    font-size: 0.78rem;
+    line-height: 1.44;
+  }
+
+  .ai-workflow-band {
+    margin-top: 1.35rem;
+    padding: 1.05rem;
+    gap: 0.85rem;
+    border-radius: 14px;
+  }
+
+  .ai-wf-title {
+    font-size: 1.18rem;
+  }
+
+  .ai-wf-desc {
+    font-size: 0.82rem;
+    line-height: 1.52;
+  }
+
+  .ai-wf-list {
+    gap: 0.4rem;
+  }
+
+  .ai-wf-list li {
+    font-size: 0.8rem;
+    line-height: 1.42;
+  }
+
+  .about-traits-grid {
+    margin-top: 1rem;
+    gap: 0.85rem;
+  }
+
+  .about-trait-card {
+    padding: 1rem;
+    gap: 0.55rem;
+    border-radius: 14px;
+  }
+
+  .about-trait-title {
+    font-size: 1.1rem;
+  }
+
+  .about-trait-desc {
+    font-size: 0.82rem;
+    line-height: 1.5;
+  }
+
+  .about-trait-list {
+    gap: 0.34rem;
+  }
+
+  .about-trait-list li {
+    font-size: 0.8rem;
+    line-height: 1.42;
+  }
+
+  .lang-row {
+    padding-block: 0.6rem;
+    gap: 0.18rem;
+  }
+
+  .lang-name {
+    font-size: 0.92rem;
+  }
+
+  .lang-level {
+    font-size: 0.68rem;
+  }
+
+  .lang-note {
+    font-size: 0.76rem;
+    line-height: 1.45;
+  }
+
+  .about-highlights {
+    margin-top: 1.5rem;
+  }
+
+  .highlight-cell {
+    padding: 0.85rem 0.6rem;
+    gap: 0.18rem;
+  }
+
+  .highlight-value {
+    font-size: 1.12rem;
+  }
+
+  .highlight-label {
+    font-size: 0.62rem;
+  }
+
+  .highlight-note {
+    font-size: 0.72rem;
+    line-height: 1.38;
+  }
+}

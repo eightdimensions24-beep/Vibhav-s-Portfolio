@@ -3,11 +3,14 @@ import { PROFILE, SOCIAL_LINKS } from '../data/portfolio';
 import {
   IconArrowUp,
   IconArrowUpRight,
+  IconDownload,
+  IconInstagram,
   IconLinkedIn,
   IconMail,
   IconPhone,
   IconSocialById,
   IconWhatsApp,
+  IconYouTube,
 } from '../components/Icons';
 import './ContactSection.css';
 
@@ -98,6 +101,17 @@ export default function ContactSection() {
               <span>Chat on WhatsApp</span>
               <IconArrowUpRight />
             </a>
+            {PROFILE.resume.available ? (
+              <a
+                href={PROFILE.resume.href}
+                download={PROFILE.resume.fileName}
+                className="btn btn-outline-light btn-download"
+                data-cursor="CV"
+              >
+                <IconDownload />
+                <span>{PROFILE.resume.buttonLabel}</span>
+              </a>
+            ) : null}
           </div>
         </div>
 
@@ -129,27 +143,66 @@ export default function ContactSection() {
         <div className="social-section-block">
           <span className="social-section-label">Channels &amp; Organizations</span>
           <div className="social-grid" data-reveal-group>
-            {SOCIAL_LINKS.map((item) => (
-              <a
-                key={item.id}
-                href={item.href}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="social-card"
-                data-reveal-card
-                data-cursor="OPEN"
-              >
-                <div className="social-card-top">
-                  <span className="social-icon-wrap" aria-hidden="true">
-                    <IconSocialById id={item.id} />
-                  </span>
-                  <IconArrowUpRight className="social-arrow" />
-                </div>
-                <h3 className="social-label">{item.label}</h3>
-                <p className="social-handle">{item.handle}</p>
-                <p className="social-desc">{item.description}</p>
-              </a>
-            ))}
+            {SOCIAL_LINKS.map((item) =>
+              item.youtubeHref ? (
+                <article
+                  key={item.id}
+                  className="social-card social-card-multi"
+                  data-reveal-card
+                >
+                  <div className="social-card-top">
+                    <span className="social-icon-wrap" aria-hidden="true">
+                      <IconSocialById id={item.id} />
+                    </span>
+                  </div>
+                  <h3 className="social-label">{item.label}</h3>
+                  <p className="social-handle">{item.handle}</p>
+                  <p className="social-desc">{item.description}</p>
+                  <div className="social-sub-links">
+                    <a
+                      href={item.href}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="social-sub-link"
+                      aria-label={`${item.label} on Instagram (opens in a new tab)`}
+                    >
+                      <IconInstagram />
+                      <span>Instagram</span>
+                    </a>
+                    <a
+                      href={item.youtubeHref}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="social-sub-link"
+                      aria-label={`${item.label} on YouTube (opens in a new tab)`}
+                    >
+                      <IconYouTube />
+                      <span>YouTube</span>
+                    </a>
+                  </div>
+                </article>
+              ) : (
+                <a
+                  key={item.id}
+                  href={item.href}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="social-card"
+                  data-reveal-card
+                  data-cursor="OPEN"
+                >
+                  <div className="social-card-top">
+                    <span className="social-icon-wrap" aria-hidden="true">
+                      <IconSocialById id={item.id} />
+                    </span>
+                    <IconArrowUpRight className="social-arrow" />
+                  </div>
+                  <h3 className="social-label">{item.label}</h3>
+                  <p className="social-handle">{item.handle}</p>
+                  <p className="social-desc">{item.description}</p>
+                </a>
+              )
+            )}
           </div>
         </div>
 

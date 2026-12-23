@@ -1,7 +1,7 @@
 import React, { useEffect, useRef } from 'react';
 import { PROFILE } from '../data/portfolio';
 import { gsap, prefersReducedMotion } from '../animations/motion';
-import { IconArrowDown, IconArrowUpRight } from '../components/Icons';
+import { IconArrowDown, IconArrowUpRight, IconDownload } from '../components/Icons';
 import './HeroSection.css';
 
 export default function HeroSection({ ready }) {
@@ -27,64 +27,64 @@ export default function HeroSection({ ready }) {
 
       tl.fromTo(
         '[data-hero="eyebrow"]',
-        { opacity: 0, y: 18 },
-        { opacity: 1, y: 0, duration: 0.7 }
+        { opacity: 0, y: 12 },
+        { opacity: 1, y: 0, duration: 0.42 }
       )
         .fromTo(
           '[data-hero="line"]',
-          { yPercent: 112, opacity: 0.15 },
-          { yPercent: 0, opacity: 1, duration: 0.95, stagger: 0.09 },
-          '-=0.45'
+          { yPercent: 105, opacity: 0.25 },
+          { yPercent: 0, opacity: 1, duration: 0.56, stagger: 0.05 },
+          '-=0.3'
         )
         .fromTo(
           '[data-hero="portrait"]',
           {
-            clipPath: 'inset(100% 0% 0% 0% round 16px)',
-            scale: 1.08,
+            clipPath: 'inset(24% 0% 0% 0% round 16px)',
+            scale: 1.04,
           },
           {
             clipPath: 'inset(0% 0% 0% 0% round 16px)',
             scale: 1,
-            duration: 1.15,
-            ease: 'expo.inOut',
+            duration: 0.62,
+            ease: 'expo.out',
           },
-          '-=0.95'
+          '-=0.5'
         )
         .fromTo(
           '[data-hero="meta"]',
-          { opacity: 0, y: 20 },
-          { opacity: 1, y: 0, duration: 0.75, stagger: 0.07 },
-          '-=0.6'
+          { opacity: 0, y: 12 },
+          { opacity: 1, y: 0, duration: 0.45, stagger: 0.04 },
+          '-=0.4'
         )
         .fromTo(
           '[data-hero="badge"]',
-          { opacity: 0, y: 24, scale: 0.94 },
-          { opacity: 1, y: 0, scale: 1, duration: 0.8, stagger: 0.1 },
-          '-=0.55'
+          { opacity: 0, y: 12, scale: 0.96 },
+          { opacity: 1, y: 0, scale: 1, duration: 0.45, stagger: 0.05 },
+          '-=0.35'
         );
 
-      // Subtle continuous scroll-linked parallax on the portrait frame
-      if (portraitImgRef.current && portraitWrapRef.current) {
+      // Subtle continuous scroll-linked parallax on desktop portrait frame
+      if (window.innerWidth >= 640 && portraitImgRef.current && portraitWrapRef.current) {
         gsap.to(portraitImgRef.current, {
-          yPercent: 10,
-          scale: 1.06,
+          yPercent: 8,
+          scale: 1.05,
           ease: 'none',
           scrollTrigger: {
             trigger: sectionRef.current,
             start: 'top top',
             end: 'bottom top',
-            scrub: 0.6,
+            scrub: 0.35,
           },
         });
 
         gsap.to(portraitWrapRef.current, {
-          y: -36,
+          y: -26,
           ease: 'none',
           scrollTrigger: {
             trigger: sectionRef.current,
             start: 'top top',
             end: 'bottom top',
-            scrub: 0.6,
+            scrub: 0.35,
           },
         });
       }
@@ -149,6 +149,17 @@ export default function HeroSection({ ready }) {
               >
                 <span>Contact</span>
               </a>
+              {PROFILE.resume.available ? (
+                <a
+                  href={PROFILE.resume.href}
+                  download={PROFILE.resume.fileName}
+                  className="btn btn-outline-dark btn-download"
+                  data-cursor="CV"
+                >
+                  <IconDownload />
+                  <span>{PROFILE.resume.buttonLabel}</span>
+                </a>
+              ) : null}
             </div>
           </div>
 
@@ -202,9 +213,9 @@ export default function HeroSection({ ready }) {
           <div className="hero-discipline-tags">
             <span>Video Editor</span>
             <span aria-hidden="true">·</span>
-            <span>AI-Assisted Web Dev</span>
-            <span aria-hidden="true">·</span>
             <span>AI Video</span>
+            <span aria-hidden="true">·</span>
+            <span>Motion Graphics</span>
           </div>
         </div>
       </div>

@@ -54,13 +54,10 @@ export default function AboutSection() {
                 Vadodara.
               </p>
               <p>
-                My workflow combines video editing first, alongside{' '}
-                <strong>AI-assisted website development</strong> (turning creative
-                concepts into responsive live websites),{' '}
-                <strong>AI video production</strong>,{' '}
-                <strong>motion graphics (intermediate+)</strong>, and custom{' '}
-                <strong>After Effects extension development</strong> to speed up
-                repetitive timeline tasks.
+                My primary focus is <strong>video editing</strong> — building rhythm,
+                clarity, and retention for social, commercial, and storytelling edits.
+                Alongside it, I bring practical AI-assisted workflows, motion graphics,
+                and custom After Effects tools listed in the focus ledger.
               </p>
             </div>
 

@@ -11,6 +11,9 @@ export default defineConfig({
       ignored: [
         path.resolve(__dirname, 'Videos'),
         path.resolve(__dirname, 'assets'),
+        path.resolve(__dirname, 'showreel'),
+        path.resolve(__dirname, 'showreel-nexus'),
+        path.resolve(__dirname, 'Vibhav_Showreel_AfterEffects'),
       ],
     },
   },

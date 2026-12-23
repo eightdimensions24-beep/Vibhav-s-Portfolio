@@ -16,11 +16,24 @@
  * and crisp WebP posters live in `public/assets/projects/thumbnails/`.
  */
 
+export const SHOWREEL = {
+  eyebrow: 'Featured Showreel · 0:44',
+  heading: 'SELECTED WORK — SHOWREEL',
+  description: 'A glimpse into my editing style, creative direction and motion work.',
+  sourceFile: 'Videos/SHOWREEL.mp4',
+  resolution: '1920 × 1080 · 30fps · 16:9',
+  duration: '0:44',
+  src: '/assets/showreel/showreel.mp4',
+  poster: '/assets/showreel/showreel-poster.webp',
+  mimeType: 'video/mp4',
+};
+
 export const PROJECT_EMPTY_HOUSE = {
   id: 'the-empty-house',
   order: '01',
   title: 'The Empty House',
   category: 'Featured AI Storytelling',
+  footageType: 'AI-Generated Footage',
   badge: 'Featured Project',
   aspectRatio: '16:9',
   duration: '1:00',
@@ -30,6 +43,7 @@ export const PROJECT_EMPTY_HOUSE = {
   src: '/assets/projects/reels/the-empty-house.mp4',
   poster: '/assets/projects/thumbnails/the-empty-house.webp',
   role: 'AI Storytelling & Video Editor',
+  contribution: 'Narrative pacing, clip assembly, visual continuity, and sound balance.',
   tools: ['Adobe Premiere Pro', 'Google Flow', 'ChatGPT'],
   description:
     'A widescreen AI storytelling short film following quiet homecoming moments, memories, and warm golden-hour atmosphere — shaped through pacing, visual continuity, and sound design.',
@@ -40,6 +54,7 @@ export const PROJECT_TALKING_HEAD = {
   order: '02',
   title: 'Talking Head / Podcast Edit',
   category: 'Talking-Head Editing',
+  footageType: 'AI-Generated Raw Footage',
   badge: 'AI-Generated Raw Footage',
   aspectRatio: '9:16',
   duration: '0:27',
@@ -49,6 +64,7 @@ export const PROJECT_TALKING_HEAD = {
   src: '/assets/projects/reels/ai-podcast-edit.mp4',
   poster: '/assets/projects/thumbnails/ai-podcast-edit.webp',
   role: 'Video Editor & Motion Graphics',
+  contribution: 'Tight pacing cuts, animated captions, and supporting on-screen visual elements.',
   tools: ['Adobe After Effects', 'Adobe Premiere Pro', 'Captions & Visual Elements'],
   description:
     'Podcast-style talking-head edit built on AI-generated raw footage — edited with pacing cuts, captions, and supporting visual elements rather than real recorded footage.',
@@ -60,6 +76,7 @@ export const PROJECT_AI_INFLUENCER = {
   title: 'AI Influencer Edit',
   subtitle: 'Stylized portrait transitions & warm grading',
   category: 'AI Video Production',
+  footageType: 'AI-Generated Footage',
   aspectRatio: '9:16',
   duration: '0:26',
   resolution: '2160 × 3840 (4K) · 48fps',
@@ -68,6 +85,7 @@ export const PROJECT_AI_INFLUENCER = {
   src: '/assets/projects/reels/ai-influencer-edit.mp4',
   poster: '/assets/projects/thumbnails/ai-influencer-edit.webp',
   role: 'Video Editor & AI Production',
+  contribution: 'AI visual workflow assembly, framing transitions, and warm color grading.',
   tools: ['Adobe Premiere Pro', 'Google Flow', 'ChatGPT'],
   description:
     'Vertical 4K-sourced AI influencer edit combining mirror-recording framing, golden portrait close-ups, and heritage corridor visuals.',
@@ -79,6 +97,7 @@ export const PROJECT_RESTAURANT = {
   title: 'Restaurant Reel',
   subtitle: 'Vrindavan Grand — promotional speed-ramp edit',
   category: 'Restaurant & Food Promo',
+  footageType: 'Real Footage',
   aspectRatio: '9:16',
   duration: '0:31',
   resolution: '1080 × 1920 · 60fps',
@@ -87,6 +106,7 @@ export const PROJECT_RESTAURANT = {
   src: '/assets/projects/reels/restaurant-reel.mp4',
   poster: '/assets/projects/thumbnails/restaurant-reel.webp',
   role: 'Video Editor',
+  contribution: 'Promotional cut selection, speed ramping, beat-aligned pacing, and transitions.',
   tools: ['Adobe Premiere Pro', 'Adobe After Effects', 'Speed Ramping'],
   description:
     'Promotional restaurant and catering reel combining speed-ramp pacing, venue ambiance, buffet spreads, and live wok-flame cooking.',
@@ -98,6 +118,7 @@ export const PROJECT_COOKING = {
   title: 'Cooking Reel',
   subtitle: 'Fast-paced kitchen prep & plating cut',
   category: 'Culinary Editing',
+  footageType: 'Real Footage',
   aspectRatio: '9:16',
   duration: '0:18',
   resolution: '1080 × 1920 · 60fps',
@@ -106,6 +127,7 @@ export const PROJECT_COOKING = {
   src: '/assets/projects/reels/cooking-reel.mp4',
   poster: '/assets/projects/thumbnails/cooking-reel.webp',
   role: 'Video Editor',
+  contribution: 'Fast-paced culinary sequencing, rhythmic cuts, and plating highlight polish.',
   tools: ['Adobe Premiere Pro', 'Adobe After Effects'],
   description:
     'Vertical culinary reel capturing sizzling pan prep, simmering sauce, and final flatbread plating.',
@@ -118,6 +140,7 @@ export const AUTOMOTIVE_COLLECTION = [
     title: 'Car Reel 1',
     subtitle: 'Indoor car show & burnout speed ramp',
     category: 'Car Speed Ramp Edit',
+    footageType: 'Real Footage',
     aspectRatio: '9:16',
     duration: '0:23',
     resolution: '1212 × 2160 · 30fps',
@@ -126,6 +149,7 @@ export const AUTOMOTIVE_COLLECTION = [
     src: '/assets/projects/reels/car-reel-1.webm',
     poster: '/assets/projects/thumbnails/car-reel-1.webp',
     role: 'Video Editor & Motion Graphics',
+    contribution: 'Speed-ramp timing, energetic cuts, and wheel-rim transition effects.',
     tools: ['Adobe After Effects', 'Adobe Premiere Pro', 'Speed Ramping'],
     description:
       'High-energy automotive showreel featuring rapid speed ramps and fiery wheel-rim transition effects.',
@@ -136,6 +160,7 @@ export const AUTOMOTIVE_COLLECTION = [
     title: 'Car Reel 2',
     subtitle: 'Lakeside golden-hour speed ramp cut',
     category: 'Car Speed Ramp Edit',
+    footageType: 'Real Footage',
     aspectRatio: '9:16',
     duration: '0:26',
     resolution: '1080 × 1920 · 30fps',
@@ -144,6 +169,7 @@ export const AUTOMOTIVE_COLLECTION = [
     src: '/assets/projects/reels/car-reel-2.mp4',
     poster: '/assets/projects/thumbnails/car-reel-2.webp',
     role: 'Video Editor & Motion Graphics',
+    contribution: 'Smooth lakeside speed ramps, exterior angle pacing, and detail reveals.',
     tools: ['Adobe After Effects', 'Adobe Premiere Pro', 'Speed Ramping'],
     description:
       'Outdoor lakeside automotive edit highlighting smooth speed-ramp pacing across exterior angles and glowing headlight details.',
@@ -154,6 +180,7 @@ export const AUTOMOTIVE_COLLECTION = [
     title: 'Car Reel 3',
     subtitle: 'Rooftop Audi R8 speed ramp & masking',
     category: 'Car Speed Ramp Edit',
+    footageType: 'Real Footage',
     aspectRatio: '9:16',
     duration: '0:30',
     resolution: '1080 × 1920 · 60fps',
@@ -162,6 +189,7 @@ export const AUTOMOTIVE_COLLECTION = [
     src: '/assets/projects/reels/car-reel-3.mp4',
     poster: '/assets/projects/thumbnails/car-reel-3.webp',
     role: 'Video Editor & Motion Graphics',
+    contribution: '60fps speed-ramp pacing and masked cutout car transitions.',
     tools: ['Adobe After Effects', 'Adobe Premiere Pro', 'Speed Ramping'],
     description:
       'Rooftop Audi R8 edit pairing 60fps speed ramps with masked cutout car transitions.',
@@ -174,6 +202,7 @@ export const PROJECT_LIT_AND_CO = {
   title: 'LIT & CO',
   subtitle: 'AI-assisted restaurant launch promotional reel',
   category: 'AI Commercial Promo',
+  footageType: 'AI-Assisted Visuals',
   aspectRatio: '9:16',
   duration: '0:18',
   resolution: '1080 × 1920 · 24fps',
@@ -182,6 +211,7 @@ export const PROJECT_LIT_AND_CO = {
   src: '/assets/projects/reels/lit-and-co.mp4',
   poster: '/assets/projects/thumbnails/lit-and-co.webp',
   role: 'AI Production & Video Editing',
+  contribution: 'AI-assisted café launch assembly, pacing, and web audio loudness normalization.',
   tools: ['Adobe Premiere Pro', 'Adobe After Effects', 'AI-Assisted Visuals'],
   description:
     'Illustrated-style AI-assisted café launch promo blending warm barista moments, sunlit interiors, and coffee swirl visuals (audio loudness normalized for web playback).',
@@ -193,6 +223,7 @@ export const PROJECT_CHARGE_ZONE = {
   title: 'Charge Zone',
   subtitle: 'AI-animated painted wall creative project',
   category: 'AI Visual Experiment',
+  footageType: 'Real + AI-Animated Mural',
   aspectRatio: '16:9',
   duration: '0:35',
   resolution: '1920 × 1080 · 24fps',
@@ -201,9 +232,32 @@ export const PROJECT_CHARGE_ZONE = {
   src: '/assets/charge-zone/charge-zone.mp4',
   poster: '/assets/charge-zone/charge-zone.webp',
   role: 'AI Video Production & Compositing',
+  contribution: 'AI mural animation blended with real site footage and loudness normalization.',
   tools: ['Adobe After Effects', 'AI-Assisted Animation', 'Sound Normalization'],
   description:
     'Creative project where AI was used to bring a giant painted wall mural to life — transitioning from real scaffolding and brushwork into vibrant animated storytelling.',
+};
+
+export const PROJECT_MATAJI = {
+  id: 'mataji-ai-storytelling',
+  order: '09',
+  title: 'Mataji',
+  subtitle: 'AI-generated illustrated storytelling video',
+  category: 'AI-Assisted Storytelling',
+  footageType: 'AI-Generated Footage',
+  badge: 'AI-Generated Footage',
+  aspectRatio: '9:16',
+  duration: '0:32',
+  resolution: '1080 × 1920 · 24fps',
+  sourceFile: 'Videos/mataji.mp4',
+  mediaType: 'video',
+  src: '/assets/projects/reels/mataji.mp4',
+  poster: '/assets/projects/thumbnails/mataji.webp',
+  role: 'AI Storytelling & Video Editing',
+  contribution: 'Illustrated AI visual storytelling assembly and timeline pacing.',
+  tools: ['AI-Assisted Visuals', 'DaVinci Resolve Studio'],
+  description:
+    'An illustrated AI-generated storytelling video following a devotional visual narrative — crafted with folk-art frames, crimson-and-gold lighting, and rhythmic pacing.',
 };
 
 /**

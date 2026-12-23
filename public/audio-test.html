@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Audio Isolation Test — Car Reel 1 WebM</title>
+    <style>
+      body {
+        margin: 0;
+        padding: 32px;
+        background: #17191b;
+        color: #f1eee7;
+        font-family: system-ui, -apple-system, sans-serif;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+      }
+      h1 {
+        font-size: 20px;
+        margin: 0;
+      }
+      p {
+        margin: 0;
+        color: #b3aea6;
+        max-width: 560px;
+        text-align: center;
+        line-height: 1.5;
+      }
+      video {
+        width: min(360px, 90vw);
+        border-radius: 12px;
+        background: #000;
+        border: 1px solid #c88745;
+      }
+      pre {
+        background: #0f1113;
+        border: 1px solid #2e3236;
+        border-radius: 8px;
+        padding: 14px 18px;
+        font-size: 13px;
+        color: #f1eee7;
+        min-width: 320px;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>TEST A — Standalone HTML5 Video (No React / No Custom Player)</h1>
+    <p>
+      Click Play manually on the native browser controls below. Autoplay is disabled.
+      <code>muted = false</code> and <code>volume = 1</code>.
+    </p>
+
+    <video id="v" controls playsinline preload="auto">
+      <source src="/assets/projects/reels/car-reel-1.webm" type="video/webm" />
+      Your browser does not support WebM video.
+    </video>
+
+    <pre id="stats">Loading telemetry...</pre>
+
+    <script>
+      const v = document.getElementById('v');
+      const stats = document.getElementById('stats');
+      v.defaultMuted = false;
+      v.muted = false;
+      v.volume = 1;
+
+      function update() {
+        stats.textContent = JSON.stringify(
+          {
+            currentSrc: v.currentSrc,
+            readyState: v.readyState,
+            paused: v.paused,
+            muted: v.muted,
+            defaultMuted: v.defaultMuted,
+            volume: v.volume,
+            currentTime: Number(v.currentTime.toFixed(2)),
+            duration: Number((v.duration || 0).toFixed(2)),
+            webkitAudioDecodedByteCount: v.webkitAudioDecodedByteCount ?? 'n/a',
+            error: v.error ? `${v.error.code}: ${v.error.message}` : null,
+          },
+          null,
+          2
+        );
+      }
+
+      setInterval(update, 250);
+      ['loadedmetadata', 'play', 'pause', 'volumechange', 'error'].forEach((ev) =>
+        v.addEventListener(ev, update)
+      );
+      update();
+    </script>
+  </body>
+</html>

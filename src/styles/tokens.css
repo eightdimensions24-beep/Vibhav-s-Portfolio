@@ -37,9 +37,9 @@
   --radius-lg: 20px;
   --radius-pill: 999px;
 
-  /* Easing */
-  --ease-expo: cubic-bezier(0.16, 1, 0.3, 1);
-  --ease-smooth: cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  /* Easing — Smooth, responsive editorial curves */
+  --ease-expo: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-smooth: cubic-bezier(0.25, 0.1, 0.25, 1);
 
   /* Layering */
   --z-base: 1;
@@ -48,4 +48,12 @@
   --z-modal: 70;
   --z-preloader: 90;
   --z-cursor: 100;
+}
+
+@media (max-width: 639px) {
+  :root {
+    --gutter: 1rem;
+    --section-pad: 2.75rem;
+    --nav-height: 62px;
+  }
 }

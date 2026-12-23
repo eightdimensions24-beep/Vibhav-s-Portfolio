@@ -6,6 +6,7 @@ import {
   PROJECT_COOKING,
   PROJECT_EMPTY_HOUSE,
   PROJECT_LIT_AND_CO,
+  PROJECT_MATAJI,
   PROJECT_RESTAURANT,
   PROJECT_TALKING_HEAD,
 } from '../data/projects';
@@ -403,6 +404,59 @@ export default function SelectedWorkSection({ onOpenProject }) {
             </div>
           </article>
         </div>
+
+        {/* 09 — MATAJI (AI-Generated Illustrated Storytelling Video) */}
+        <article className="sw-feature-row" data-reveal>
+          <button
+            type="button"
+            className="sw-pair-media sw-mataji-media"
+            onClick={() => onOpenProject(PROJECT_MATAJI)}
+            data-cursor="PLAY"
+            aria-label={`Play ${PROJECT_MATAJI.title}`}
+          >
+            <img
+              src={PROJECT_MATAJI.poster}
+              alt={`${PROJECT_MATAJI.title} — AI-generated illustrated storytelling preview`}
+              loading="lazy"
+              className="sw-poster-img"
+            />
+            <div className="sw-scrim" aria-hidden="true" />
+            <div className="sw-card-top">
+              <span className="sw-order-badge">{PROJECT_MATAJI.order}</span>
+              <span className="poster-dur-pill">{PROJECT_MATAJI.duration}</span>
+            </div>
+            <span className="poster-play-btn sm" aria-hidden="true">
+              <IconPlay />
+            </span>
+          </button>
+
+          <div className="sw-pair-body">
+            <div className="th-kicker-row">
+              <span className="sw-cat-label">{PROJECT_MATAJI.category}</span>
+              <span className="sw-disclosure-pill">{PROJECT_MATAJI.badge}</span>
+            </div>
+            <h3 className="sw-pair-title">{PROJECT_MATAJI.title}</h3>
+            <p className="sw-pair-desc">{PROJECT_MATAJI.description}</p>
+            <div className="sw-tools-row">
+              {PROJECT_MATAJI.tools.map((tool) => (
+                <span key={tool} className="sw-tool-pill">
+                  {tool}
+                </span>
+              ))}
+            </div>
+            <div className="sw-pair-foot">
+              <span className="sw-meta-mono">{PROJECT_MATAJI.resolution}</span>
+              <button
+                type="button"
+                className="sw-watch-link"
+                onClick={() => onOpenProject(PROJECT_MATAJI)}
+              >
+                <span>Watch Story</span>
+                <IconArrowUpRight />
+              </button>
+            </div>
+          </div>
+        </article>
 
         {/* Adaptive Video Editing Capability Callout */}
         <article className="adaptive-editing-card" data-reveal>

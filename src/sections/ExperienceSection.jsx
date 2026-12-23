@@ -5,7 +5,11 @@ import {
   EXPERIENCE_TIMELINE,
 } from '../data/portfolio';
 import { gsap, prefersReducedMotion } from '../animations/motion';
-import { IconArrowUpRight } from '../components/Icons';
+import {
+  IconArrowUpRight,
+  IconInstagram,
+  IconYouTube,
+} from '../components/Icons';
 import './ExperienceSection.css';
 
 export default function ExperienceSection() {
@@ -93,16 +97,35 @@ export default function ExperienceSection() {
                       </span>
                     ))}
                   </div>
-                  {item.link ? (
-                    <a
-                      href={item.link}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="exp-link"
-                    >
-                      <span>{item.linkLabel}</span>
-                      <IconArrowUpRight />
-                    </a>
+                  {item.link || item.youtubeLink ? (
+                    <div className="exp-links-group">
+                      {item.link ? (
+                        <a
+                          href={item.link}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="exp-link"
+                          aria-label={`${item.organization} on Instagram (opens in a new tab)`}
+                        >
+                          <IconInstagram className="exp-link-icon" />
+                          <span>{item.linkLabel}</span>
+                          <IconArrowUpRight />
+                        </a>
+                      ) : null}
+                      {item.youtubeLink ? (
+                        <a
+                          href={item.youtubeLink}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="exp-link"
+                          aria-label={`${item.organization} on YouTube (opens in a new tab)`}
+                        >
+                          <IconYouTube className="exp-link-icon" />
+                          <span>{item.youtubeLinkLabel}</span>
+                          <IconArrowUpRight />
+                        </a>
+                      ) : null}
+                    </div>
                   ) : null}
                 </div>
               </div>
@@ -117,25 +140,46 @@ export default function ExperienceSection() {
           </div>
           <div className="companies-grid">
             {COMPANIES_WORKED_WITH.map((org) => (
-              <a
+              <article
                 key={org.id}
-                href={org.href}
-                target="_blank"
-                rel="noopener noreferrer"
                 className="company-card"
                 data-reveal-card
-                data-cursor="OPEN"
               >
                 <div className="company-card-head">
                   <h3 className="company-name">{org.name}</h3>
-                  <IconArrowUpRight className="company-arrow" />
-                </div>
-                <p className="company-area">{org.area}</p>
-                <div className="company-card-foot">
-                  <span className="company-note">{org.note}</span>
                   <span className="company-handle">{org.handle}</span>
                 </div>
-              </a>
+                <p className="company-area">{org.area}</p>
+                <p className="company-note">{org.note}</p>
+                <div className="company-card-foot">
+                  <a
+                    href={org.href}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="company-channel-link"
+                    aria-label={`${org.name} Instagram (opens in a new tab)`}
+                    data-cursor="OPEN"
+                  >
+                    <IconInstagram />
+                    <span>Instagram</span>
+                    <IconArrowUpRight className="company-arrow" />
+                  </a>
+                  {org.youtubeHref ? (
+                    <a
+                      href={org.youtubeHref}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="company-channel-link"
+                      aria-label={`${org.name} YouTube Channel (opens in a new tab)`}
+                      data-cursor="OPEN"
+                    >
+                      <IconYouTube />
+                      <span>YouTube</span>
+                      <IconArrowUpRight className="company-arrow" />
+                    </a>
+                  ) : null}
+                </div>
+              </article>
             ))}
           </div>
         </div>

@@ -27,28 +27,28 @@ export default function Preloader({ onComplete }) {
     tl.fromTo(
       textRef.current,
       { yPercent: 100, opacity: 0 },
-      { yPercent: 0, opacity: 1, duration: 0.36, ease: 'expo.out' }
+      { yPercent: 0, opacity: 1, duration: 0.22, ease: 'expo.out' }
     )
       .fromTo(
         progressRef.current,
         { scaleX: 0 },
-        { scaleX: 1, duration: 0.38, ease: 'power3.inOut' },
-        '-=0.22'
+        { scaleX: 1, duration: 0.24, ease: 'power3.inOut' },
+        '-=0.14'
       )
       .to(
         textRef.current,
-        { yPercent: -105, opacity: 0, duration: 0.25, ease: 'power3.in' },
-        '+=0.02'
+        { yPercent: -105, opacity: 0, duration: 0.16, ease: 'power3.in' },
+        '+=0.01'
       )
-      .call(fireComplete, [], '-=0.1')
+      .call(fireComplete, [], '-=0.08')
       .to(
         rootRef.current,
         {
           clipPath: 'inset(0% 0% 100% 0%)',
-          duration: 0.48,
+          duration: 0.28,
           ease: 'expo.inOut',
         },
-        '-=0.18'
+        '-=0.12'
       );
 
     return () => tl.kill();

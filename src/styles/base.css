@@ -295,6 +295,10 @@ footer[id] {
   transform: translateY(-2px);
 }
 
+.btn-download:hover svg {
+  transform: translateY(2px);
+}
+
 /* Aspect Ratio Utilities */
 .ratio-16-9 {
   aspect-ratio: 16 / 9;
@@ -306,6 +310,44 @@ footer[id] {
 
 .ratio-9-16 {
   aspect-ratio: 9 / 16;
+}
+
+/* Mobile-only editorial rhythm & compact typography (desktop unchanged) */
+@media (max-width: 639px) {
+  .eyebrow {
+    font-size: 0.66rem;
+    letter-spacing: 0.14em;
+    gap: 0.5rem;
+  }
+
+  .eyebrow::before {
+    width: 16px;
+  }
+
+  .section-header {
+    gap: 0.7rem;
+    margin-bottom: 1.5rem;
+  }
+
+  .section-header-split {
+    gap: 0.7rem;
+  }
+
+  .section-title {
+    font-size: clamp(1.78rem, 8.2vw, 2.3rem);
+    line-height: 1;
+  }
+
+  .section-subtitle {
+    font-size: 0.88rem;
+    line-height: 1.55;
+  }
+
+  .btn {
+    padding: 0.74rem 1.25rem;
+    font-size: 0.76rem;
+    gap: 0.45rem;
+  }
 }
 
 /* Reduced motion */

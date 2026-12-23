@@ -230,10 +230,17 @@
 
 .mobile-menu-inner {
   height: 100%;
-  padding: calc(var(--nav-height) + 2rem) var(--gutter) 2.5rem;
+  padding: calc(var(--nav-height) + 1rem) var(--gutter) 1.5rem;
   display: flex;
   flex-direction: column;
   justify-content: space-between;
+}
+
+@media (max-width: 639px) {
+  .mobile-nav-link {
+    padding-block: 0.48rem;
+    font-size: clamp(1.35rem, 6.8vw, 1.95rem);
+  }
 }
 
 .mobile-nav-links {

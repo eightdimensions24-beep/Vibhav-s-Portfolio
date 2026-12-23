@@ -327,6 +327,18 @@ export default function MediaModal({ modal, onClose }) {
                     <dt>Role</dt>
                     <dd>{item.role}</dd>
                   </div>
+                  {item.footageType ? (
+                    <div>
+                      <dt>Footage</dt>
+                      <dd>{item.footageType}</dd>
+                    </div>
+                  ) : null}
+                  {item.contribution ? (
+                    <div>
+                      <dt>Contribution</dt>
+                      <dd>{item.contribution}</dd>
+                    </div>
+                  ) : null}
                   {item.duration ? (
                     <div>
                       <dt>Duration</dt>

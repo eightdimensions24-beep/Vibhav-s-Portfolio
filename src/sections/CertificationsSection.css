@@ -188,3 +188,39 @@
   color: var(--color-ivory);
   word-break: break-all;
 }
+
+@media (max-width: 639px) {
+  .certs-grid {
+    gap: 0.9rem;
+  }
+
+  .cert-card-btn {
+    border-radius: 14px;
+  }
+
+  .cert-preview-wrap {
+    aspect-ratio: 16 / 10;
+    padding: 0.65rem;
+  }
+
+  .cert-details {
+    padding: 0.95rem 1rem;
+    gap: 0.35rem;
+  }
+
+  .cert-title {
+    font-size: 1.05rem;
+  }
+
+  .cert-period {
+    font-size: 0.8rem;
+  }
+
+  .cert-id-row {
+    padding-top: 0.55rem;
+  }
+
+  .cert-id-val {
+    font-size: 0.66rem;
+  }
+}

@@ -102,8 +102,35 @@ export default function ExtensionsShowcaseModal({ isOpen, initialFocusId, onClos
           {selectedExt ? (
             /* ═══ DEDICATED SINGLE-EXTENSION DETAIL VIEW ═══ */
             <div className="ext-detail-view" key={selectedExt.id}>
-              {/* Left Column: Isolated Screenshot Gallery */}
+              {/* Left Column: Optional Demo Video Slot + Isolated Screenshot Gallery */}
               <div className="ext-detail-media">
+                {selectedExt.demoVideo?.src ? (
+                  <figure className="ext-detail-figure">
+                    <video
+                      controls
+                      playsInline
+                      preload="metadata"
+                      poster={selectedExt.demoVideo.poster || undefined}
+                      className="ext-demo-video"
+                    >
+                      <source
+                        src={selectedExt.demoVideo.src}
+                        type={selectedExt.demoVideo.mimeType || 'video/mp4'}
+                      />
+                    </video>
+                    {selectedExt.demoVideo.caption ? (
+                      <figcaption className="ext-shot-caption">
+                        {selectedExt.demoVideo.caption}
+                      </figcaption>
+                    ) : null}
+                  </figure>
+                ) : (
+                  <p className="ext-demo-pending">
+                    Demo walkthrough video — pending upload for {selectedExt.name}. Real
+                    interface screenshots are shown below.
+                  </p>
+                )}
+
                 {selectedExt.screenshots.map((shot) => (
                   <figure key={shot.src} className="ext-detail-figure">
                     <button

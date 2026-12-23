@@ -4,6 +4,7 @@ import { IconArrowUpRight } from './Icons';
 import './Navbar.css';
 
 const NAV_ITEMS = [
+  { label: 'Showreel', href: '#showreel' },
   { label: 'Work', href: '#work' },
   { label: 'Websites', href: '#websites' },
   { label: 'Motion', href: '#motion' },

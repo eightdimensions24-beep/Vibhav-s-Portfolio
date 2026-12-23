@@ -19,51 +19,76 @@ export default function CustomCursor() {
     let ringX = mouseX;
     let ringY = mouseY;
     let rafId = null;
+    let visible = false;
+    let lastLabel = '';
+    let lastActive = false;
 
     const animate = () => {
-      ringX += (mouseX - ringX) * 0.16;
-      ringY += (mouseY - ringY) * 0.16;
+      const dx = mouseX - ringX;
+      const dy = mouseY - ringY;
+      ringX += dx * 0.2;
+      ringY += dy * 0.2;
+
       if (ringRef.current) {
         ringRef.current.style.transform = `translate3d(${ringX}px, ${ringY}px, 0) translate(-50%, -50%)`;
       }
       if (dotRef.current) {
         dotRef.current.style.transform = `translate3d(${mouseX}px, ${mouseY}px, 0) translate(-50%, -50%)`;
       }
-      rafId = window.requestAnimationFrame(animate);
+
+      if (Math.abs(dx) > 0.1 || Math.abs(dy) > 0.1) {
+        rafId = window.requestAnimationFrame(animate);
+      } else {
+        rafId = null;
+      }
+    };
+
+    const scheduleFrame = () => {
+      if (rafId === null) {
+        rafId = window.requestAnimationFrame(animate);
+      }
     };
 
     const handleMove = (e) => {
       mouseX = e.clientX;
       mouseY = e.clientY;
-      setIsVisible(true);
+      if (!visible) {
+        visible = true;
+        setIsVisible(true);
+      }
+      scheduleFrame();
     };
 
     const handleOver = (e) => {
       const target = e.target.closest('[data-cursor], a, button');
-      if (target) {
-        const customLabel = target.getAttribute('data-cursor') || '';
-        setLabel(customLabel);
-        setIsActive(true);
-      } else {
-        setLabel('');
-        setIsActive(false);
+      const nextLabel = target ? target.getAttribute('data-cursor') || '' : '';
+      const nextActive = Boolean(target);
+      if (nextLabel !== lastLabel) {
+        lastLabel = nextLabel;
+        setLabel(nextLabel);
+      }
+      if (nextActive !== lastActive) {
+        lastActive = nextActive;
+        setIsActive(nextActive);
       }
     };
 
     const handleLeave = () => {
-      setIsVisible(false);
+      if (visible) {
+        visible = false;
+        setIsVisible(false);
+      }
     };
 
     window.addEventListener('pointermove', handleMove, { passive: true });
     document.addEventListener('pointerover', handleOver, { passive: true });
     document.addEventListener('pointerleave', handleLeave, { passive: true });
-    rafId = window.requestAnimationFrame(animate);
 
     return () => {
       window.removeEventListener('pointermove', handleMove);
       document.removeEventListener('pointerover', handleOver);
       document.removeEventListener('pointerleave', handleLeave);
-      if (rafId) window.cancelAnimationFrame(rafId);
+      if (rafId !== null) window.cancelAnimationFrame(rafId);
     };
   }, []);
 

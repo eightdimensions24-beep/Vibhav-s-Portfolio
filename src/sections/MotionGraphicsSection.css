@@ -95,3 +95,39 @@
   line-height: 1.66;
   color: var(--color-grey-on-dark);
 }
+
+@media (max-width: 639px) {
+  .motion-split {
+    gap: 1.35rem;
+  }
+
+  .motion-left {
+    gap: 0.75rem;
+  }
+
+  .motion-summary {
+    font-size: 0.86rem;
+    line-height: 1.55;
+  }
+
+  .motion-tool-chip {
+    padding: 0.3rem 0.62rem;
+    font-size: 0.64rem;
+  }
+
+  .motion-item {
+    grid-template-columns: 28px 1fr;
+    gap: 0.65rem;
+    padding-block: 0.95rem;
+  }
+
+  .motion-item-title {
+    font-size: 1.02rem;
+    margin-bottom: 0.2rem;
+  }
+
+  .motion-item-detail {
+    font-size: 0.82rem;
+    line-height: 1.48;
+  }
+}

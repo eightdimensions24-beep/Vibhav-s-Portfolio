@@ -267,19 +267,89 @@
 }
 
 @media (max-width: 639px) {
+  .hero-section {
+    min-height: auto;
+    padding-top: calc(var(--nav-height) + 1rem);
+    padding-bottom: 1.35rem;
+  }
+
+  .hero-container {
+    gap: 1.25rem;
+  }
+
+  .hero-layout {
+    gap: 1.35rem;
+  }
+
+  .hero-copy {
+    gap: 0.8rem;
+  }
+
+  .hero-headline {
+    font-size: clamp(2rem, 9.6vw, 2.6rem);
+    line-height: 0.96;
+  }
+
+  .hero-role {
+    font-size: 0.68rem;
+    line-height: 1.5;
+    letter-spacing: 0.1em;
+    padding-left: 0.7rem;
+  }
+
+  .hero-support {
+    font-size: 0.88rem;
+    line-height: 1.52;
+  }
+
+  .hero-actions {
+    gap: 0.6rem;
+    padding-top: 0.15rem;
+  }
+
   .hero-portrait-stage {
     width: 100%;
-    padding: 8px;
+    padding: 6px;
+  }
+
+  .hero-portrait-frame {
+    aspect-ratio: 4 / 3.45;
+    max-height: 300px;
+    border-radius: 14px;
+  }
+
+  .hero-float-badge {
+    padding: 0.42rem 0.68rem;
   }
 
   .badge-top {
-    top: 20px;
-    left: 16px;
+    top: 14px;
+    left: 14px;
+    font-size: 0.62rem;
   }
 
   .badge-bottom {
-    bottom: 18px;
-    right: 16px;
+    bottom: 14px;
+    right: 14px;
+  }
+
+  .badge-caption {
+    font-size: 0.68rem;
+  }
+
+  .badge-coord {
+    font-size: 0.58rem;
+  }
+
+  .hero-bottom {
+    padding-top: 0.85rem;
+    gap: 0.5rem;
+  }
+
+  .hero-discipline-tags {
+    font-size: 0.62rem;
+    gap: 0.45rem;
+    letter-spacing: 0.1em;
   }
 }
 

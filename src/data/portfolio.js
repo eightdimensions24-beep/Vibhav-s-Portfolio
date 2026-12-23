@@ -10,9 +10,15 @@ export const PROFILE = {
   heroHeadlineLine2Accent: 'visual',
   heroHeadlineLine2End: ' STORYTELLER.',
   roleLine:
-    'VIDEO EDITOR · AI-ASSISTED WEBSITE DEVELOPER · AI VIDEO PRODUCER · MOTION GRAPHICS ARTIST · AE EXTENSION DEVELOPER',
+    'VIDEO EDITOR · AI-ASSISTED CREATIVE PRODUCTION · AI VIDEO PRODUCTION · MOTION GRAPHICS · AFTER EFFECTS EXTENSION DEVELOPMENT · AI-ASSISTED WEBSITE DEVELOPMENT',
   supportingText:
-    'Crafting engaging videos through storytelling, motion and creative technology.',
+    'Video editor crafting engaging commercial reels, storytelling cuts, and social media content — supported by AI production workflows and custom After Effects tools.',
+  resume: {
+    available: true,
+    href: '/assets/resume/Vibhav_Patel_Resume.pdf',
+    fileName: 'Vibhav_Patel_Resume.pdf',
+    buttonLabel: 'Download Resume',
+  },
   portrait: {
     webp: '/assets/portrait/vibhav-portrait.webp',
     jpg: '/assets/portrait/vibhav-portrait.jpg',
@@ -23,6 +29,8 @@ export const PROFILE = {
     youtube: 'https://www.youtube.com/channel/UCRKBXr6yFA8D1mRJG_Uc1UA',
     github: 'https://github.com/eightdimensions24-beep',
     barodaChronicles: 'https://www.instagram.com/the.baroda.chronicles/',
+    barodaChroniclesYoutube:
+      'https://www.youtube.com/channel/UCA_hcCn3Scs2SBAF6GgPJog',
     lmpCoworking: 'https://www.instagram.com/lmpco.working.lounge?lqvp=eGVwaGo5ZDM4Zmkz',
     linkedin: 'https://www.linkedin.com/in/vibhav-patel-18071a273/',
     whatsapp: 'https://wa.me/919016148881',
@@ -66,6 +74,7 @@ export const SOCIAL_LINKS = [
     label: 'Baroda Chronicles',
     handle: '@the.baroda.chronicles',
     href: PROFILE.social.barodaChronicles,
+    youtubeHref: PROFILE.social.barodaChroniclesYoutube,
     description: '6 months of video editing & social content',
   },
   {
@@ -85,6 +94,7 @@ export const COMPANIES_WORKED_WITH = [
     note: '6 months contributing video editing and social media content',
     handle: '@the.baroda.chronicles',
     href: PROFILE.social.barodaChronicles,
+    youtubeHref: PROFILE.social.barodaChroniclesYoutube,
   },
   {
     id: 'company-lmp-coworking',
@@ -113,19 +123,20 @@ export const ABOUT_HIGHLIGHTS = [
     note: 'Modular program · Vadodara',
   },
   {
-    value: '10 Videos',
+    value: '11 Videos',
     label: 'Curated Library',
     note: 'AI storytelling, mural animation, cars & promos',
   },
 ];
 
 /**
- * Strict Priority Hierarchy:
+ * Recruiter-facing capability hierarchy:
  * 1. Video Editor — Primary identity
- * 2. AI-Assisted Website Developer
- * 3. AI Video Producer
- * 4. Motion Graphics Artist
- * 5. After Effects Extension Developer
+ * 2. AI-Assisted Creative Production
+ * 3. AI Video Production
+ * 4. Motion Graphics
+ * 5. After Effects Extension Development
+ * 6. AI-Assisted Website Development
  */
 export const PRIORITY_DISCIPLINES = [
   {
@@ -133,35 +144,42 @@ export const PRIORITY_DISCIPLINES = [
     title: 'Video Editor',
     level: 'Primary Identity',
     description:
-      'Story-driven pacing, automotive speed ramps, food & restaurant promotional reels, talking-head/podcast cuts, wedding edits, and social media storytelling.',
+      'Story-driven pacing, restaurant & food promo reels, talking-head/podcast cuts, automotive speed ramps, commercial social edits, and wedding video editing.',
   },
   {
     rank: '02',
-    title: 'AI-Assisted Website Developer',
-    level: 'Featured Work',
+    title: 'AI-Assisted Creative Production',
+    level: 'Supporting Capability',
     description:
-      'Using AI-powered development tools and modern web workflows to design, build, and launch responsive websites — including Amrut Ice-Pops and Starlit Solitaire.',
+      'Integrating AI-powered tools into concept development, visual generation, and modern creative workflows alongside traditional editing.',
   },
   {
     rank: '03',
-    title: 'AI Video Producer',
-    level: 'Core Capability',
+    title: 'AI Video Production',
+    level: 'Supporting Capability',
     description:
-      'Combining AI-generated footage and stylized visual concepts with disciplined editing, pacing, captions, and sound design.',
+      'Shaping AI-generated footage and illustrated narratives through editing, pacing, captions, and sound design — clearly labeled separately from real footage.',
   },
   {
     rank: '04',
-    title: 'Motion Graphics Artist',
+    title: 'Motion Graphics',
     level: 'Intermediate+',
     description:
-      'Above basic/intermediate motion design — clean titles, masking transitions, kinetic elements, and visual polish that serve the edit.',
+      'Clean titles, masking transitions, kinetic elements, and visual polish that serve the cut rather than overwhelm it.',
   },
   {
     rank: '05',
-    title: 'After Effects Extension Developer',
+    title: 'After Effects Extension Development',
     level: 'Technical Capability',
     description:
-      'Building custom Adobe CEP extensions, ExtendScript/JSX scripts, and practical workflow tools that automate repetitive editing tasks.',
+      'Building custom Adobe CEP extensions, ExtendScript/JSX scripts, and workflow tools that speed up repetitive timeline tasks.',
+  },
+  {
+    rank: '06',
+    title: 'AI-Assisted Website Development',
+    level: 'Additional Capability',
+    description:
+      'Using AI-assisted workflows to turn creative ideas into responsive live websites — including Amrut Ice-Pops and Starlit Solitaire.',
   },
 ];
 
@@ -274,14 +292,16 @@ export const EXPERIENCE_TIMELINE = [
     id: 'baroda-chronicles',
     index: '02',
     organization: 'Baroda Chronicles',
-    role: 'Video Editing & Creative Social Media Content',
-    period: '6 Months',
-    duration: '6 Months Experience',
+    role: 'Video Editing & Social Media Content',
+    period: 'Approx. 6 Months',
+    duration: 'Company Experience',
     summary:
-      'Edited engaging videos and creative social media content for a Vadodara-focused cultural platform, sharpening pacing, storytelling, and turnaround consistency.',
-    tags: ['Video Editing', 'Social Media Reels', 'Visual Storytelling'],
+      'Contributed video editing and creative social media content for Baroda Chronicles over approximately six months, focusing on visual pacing and short-form storytelling.',
+    tags: ['Video Editing', 'Social Media Content', 'Short-Form Pacing'],
     link: PROFILE.social.barodaChronicles,
-    linkLabel: 'Visit @the.baroda.chronicles',
+    linkLabel: 'Instagram',
+    youtubeLink: PROFILE.social.barodaChroniclesYoutube,
+    youtubeLinkLabel: 'YouTube',
   },
 ];
 
