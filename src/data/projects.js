@@ -24,7 +24,7 @@ export const SHOWREEL = {
   resolution: '1920 × 1080 · 30fps · 16:9',
   duration: '0:44',
   src: '/assets/showreel/showreel.mp4',
-  poster: '/assets/showreel/showreel-poster.webp',
+  poster: '/assets/showreel/showreel-poster-v2.webp',
   mimeType: 'video/mp4',
 };
 

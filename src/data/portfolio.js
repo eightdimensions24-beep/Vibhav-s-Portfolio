@@ -18,6 +18,7 @@ export const PROFILE = {
     href: '/assets/resume/Vibhav_Patel_Resume.pdf',
     fileName: 'Vibhav_Patel_Resume.pdf',
     buttonLabel: 'Download Resume',
+    showLabel: 'Show Resume',
   },
   portrait: {
     webp: '/assets/portrait/vibhav-portrait.webp',

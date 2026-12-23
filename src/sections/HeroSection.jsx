@@ -1,7 +1,7 @@
 import React, { useEffect, useRef } from 'react';
 import { PROFILE } from '../data/portfolio';
 import { gsap, prefersReducedMotion } from '../animations/motion';
-import { IconArrowDown, IconArrowUpRight, IconDownload } from '../components/Icons';
+import { IconArrowDown, IconArrowUpRight } from '../components/Icons';
 import './HeroSection.css';
 
 export default function HeroSection({ ready }) {
@@ -152,12 +152,13 @@ export default function HeroSection({ ready }) {
               {PROFILE.resume.available ? (
                 <a
                   href={PROFILE.resume.href}
-                  download={PROFILE.resume.fileName}
-                  className="btn btn-outline-dark btn-download"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="btn btn-outline-dark"
                   data-cursor="CV"
                 >
-                  <IconDownload />
-                  <span>{PROFILE.resume.buttonLabel}</span>
+                  <span>{PROFILE.resume.showLabel}</span>
+                  <IconArrowUpRight />
                 </a>
               ) : null}
             </div>
