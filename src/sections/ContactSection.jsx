@@ -125,9 +125,9 @@ export default function ContactSection() {
           ))}
         </div>
 
-        {/* Social & Work References Row */}
+        {/* Social & Organization Links Row */}
         <div className="social-section-block">
-          <span className="social-section-label">Channels &amp; Work References</span>
+          <span className="social-section-label">Channels &amp; Organizations</span>
           <div className="social-grid" data-reveal-group>
             {SOCIAL_LINKS.map((item) => (
               <a
@@ -163,10 +163,14 @@ export default function ContactSection() {
             <span className="footer-location">{PROFILE.location}</span>
           </div>
 
-          <p className="footer-copy">
-            © {new Date().getFullYear()} {PROFILE.name}. Built locally with React, Vite
-            &amp; GSAP.
-          </p>
+          <div className="footer-credit">
+            <p className="footer-copy">
+              Designed &amp; Developed by {PROFILE.name}
+            </p>
+            <p className="footer-credit-sub">
+              Built with an AI-assisted development workflow.
+            </p>
+          </div>
 
           <a href="#hero" className="back-to-top" aria-label="Back to top">
             <span>Top</span>

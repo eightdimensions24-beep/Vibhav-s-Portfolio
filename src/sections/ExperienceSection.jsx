@@ -1,5 +1,9 @@
 import React, { useEffect, useRef } from 'react';
-import { EDUCATION, EXPERIENCE_TIMELINE } from '../data/portfolio';
+import {
+  COMPANIES_WORKED_WITH,
+  EDUCATION,
+  EXPERIENCE_TIMELINE,
+} from '../data/portfolio';
 import { gsap, prefersReducedMotion } from '../animations/motion';
 import { IconArrowUpRight } from '../components/Icons';
 import './ExperienceSection.css';
@@ -104,6 +108,36 @@ export default function ExperienceSection() {
               </div>
             </article>
           ))}
+        </div>
+
+        {/* Companies I've Worked With */}
+        <div className="companies-block" data-reveal-group>
+          <div className="companies-header">
+            <span className="eyebrow">Companies I&apos;ve Worked With</span>
+          </div>
+          <div className="companies-grid">
+            {COMPANIES_WORKED_WITH.map((org) => (
+              <a
+                key={org.id}
+                href={org.href}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="company-card"
+                data-reveal-card
+                data-cursor="OPEN"
+              >
+                <div className="company-card-head">
+                  <h3 className="company-name">{org.name}</h3>
+                  <IconArrowUpRight className="company-arrow" />
+                </div>
+                <p className="company-area">{org.area}</p>
+                <div className="company-card-foot">
+                  <span className="company-note">{org.note}</span>
+                  <span className="company-handle">{org.handle}</span>
+                </div>
+              </a>
+            ))}
+          </div>
         </div>
 
         {/* Education Ledger */}

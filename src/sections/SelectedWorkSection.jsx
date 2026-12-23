@@ -9,7 +9,6 @@ import {
   PROJECT_RESTAURANT,
   PROJECT_TALKING_HEAD,
 } from '../data/projects';
-import { CLIENT_REFERENCES } from '../data/portfolio';
 import { IconArrowUpRight, IconPlay } from '../components/Icons';
 import './SelectedWorkSection.css';
 
@@ -82,6 +81,13 @@ export default function SelectedWorkSection({ onOpenProject }) {
             <div className="eh-info-left">
               <h3 className="eh-title">{PROJECT_EMPTY_HOUSE.title}</h3>
               <p className="eh-desc">{PROJECT_EMPTY_HOUSE.description}</p>
+              <div className="sw-tools-row">
+                {PROJECT_EMPTY_HOUSE.tools.map((tool) => (
+                  <span key={tool} className="sw-tool-pill">
+                    {tool}
+                  </span>
+                ))}
+              </div>
             </div>
             <div className="eh-info-right">
               <button
@@ -130,6 +136,13 @@ export default function SelectedWorkSection({ onOpenProject }) {
             </div>
             <h3 className="th-title">{PROJECT_TALKING_HEAD.title}</h3>
             <p className="th-desc">{PROJECT_TALKING_HEAD.description}</p>
+            <div className="sw-tools-row">
+              {PROJECT_TALKING_HEAD.tools.map((tool) => (
+                <span key={tool} className="sw-tool-pill">
+                  {tool}
+                </span>
+              ))}
+            </div>
             <dl className="th-specs">
               <div>
                 <dt>Format</dt>
@@ -198,6 +211,20 @@ export default function SelectedWorkSection({ onOpenProject }) {
                     <IconArrowUpRight className="sw-arrow" />
                   </div>
                   <p className="sw-sub">{project.subtitle}</p>
+                  <div className="sw-tools-row">
+                    {project.tools
+                      .filter(
+                        (t) =>
+                          t.startsWith('Adobe ') ||
+                          t === 'Google Flow' ||
+                          t === 'ChatGPT'
+                      )
+                      .map((tool) => (
+                        <span key={tool} className="sw-tool-pill">
+                          {tool}
+                        </span>
+                      ))}
+                  </div>
                   <span className="sw-meta-mono">{project.resolution}</span>
                 </div>
               </button>
@@ -253,6 +280,15 @@ export default function SelectedWorkSection({ onOpenProject }) {
                       <IconArrowUpRight className="sw-arrow" />
                     </div>
                     <p className="sw-sub on-dark">{reel.subtitle}</p>
+                    <div className="sw-tools-row">
+                      {reel.tools
+                        .filter((t) => t.startsWith('Adobe '))
+                        .map((tool) => (
+                          <span key={tool} className="sw-tool-pill on-dark">
+                            {tool}
+                          </span>
+                        ))}
+                    </div>
                     <span className="sw-meta-mono on-dark">{reel.resolution}</span>
                   </div>
                 </button>
@@ -292,6 +328,15 @@ export default function SelectedWorkSection({ onOpenProject }) {
               <span className="sw-cat-label">{PROJECT_LIT_AND_CO.category}</span>
               <h3 className="sw-pair-title">{PROJECT_LIT_AND_CO.title}</h3>
               <p className="sw-pair-desc">{PROJECT_LIT_AND_CO.description}</p>
+              <div className="sw-tools-row">
+                {PROJECT_LIT_AND_CO.tools
+                  .filter((t) => t.startsWith('Adobe '))
+                  .map((tool) => (
+                    <span key={tool} className="sw-tool-pill">
+                      {tool}
+                    </span>
+                  ))}
+              </div>
               <div className="sw-pair-foot">
                 <span className="sw-meta-mono">{PROJECT_LIT_AND_CO.resolution}</span>
                 <button
@@ -335,6 +380,15 @@ export default function SelectedWorkSection({ onOpenProject }) {
               <span className="sw-cat-label">{PROJECT_CHARGE_ZONE.category}</span>
               <h3 className="sw-pair-title">{PROJECT_CHARGE_ZONE.title}</h3>
               <p className="sw-pair-desc">{PROJECT_CHARGE_ZONE.description}</p>
+              <div className="sw-tools-row">
+                {PROJECT_CHARGE_ZONE.tools
+                  .filter((t) => t.startsWith('Adobe '))
+                  .map((tool) => (
+                    <span key={tool} className="sw-tool-pill">
+                      {tool}
+                    </span>
+                  ))}
+              </div>
               <div className="sw-pair-foot">
                 <span className="sw-meta-mono">{PROJECT_CHARGE_ZONE.resolution}</span>
                 <button
@@ -350,34 +404,26 @@ export default function SelectedWorkSection({ onOpenProject }) {
           </article>
         </div>
 
-        {/* Compact Separate Professional Client References */}
-        <div className="client-refs-block" data-reveal>
-          <span className="client-refs-label">
-            Professional Client &amp; Page References
-          </span>
-          <div className="client-refs-grid">
-            {CLIENT_REFERENCES.map((client) => (
-              <a
-                key={client.id}
-                href={client.href}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="client-ref-card"
-                data-cursor="OPEN"
-              >
-                <div className="client-ref-head">
-                  <h3>{client.name}</h3>
-                  <IconArrowUpRight className="client-ref-arrow" />
-                </div>
-                <p className="client-ref-role">{client.role}</p>
-                <div className="client-ref-foot">
-                  <span className="client-ref-note">{client.note}</span>
-                  <span className="client-ref-handle">{client.handle}</span>
-                </div>
-              </a>
-            ))}
+        {/* Adaptive Video Editing Capability Callout */}
+        <article className="adaptive-editing-card" data-reveal>
+          <span className="adaptive-kicker">Editing Approach</span>
+          <h3 className="adaptive-title">
+            ADAPTIVE VIDEO EDITING &amp; STYLE REPLICATION
+          </h3>
+          <p className="adaptive-desc">
+            Every project has its own visual language. I can study different editing
+            styles, break down their creative techniques and recreate similar visual
+            treatments based on project requirements. From cinematic storytelling and
+            fast-paced automotive edits to social media content and documentary-style
+            videos, I adapt my editing approach to the desired style.
+          </p>
+          <div className="adaptive-pillars">
+            <span>Cinematic Storytelling</span>
+            <span>Automotive Edits</span>
+            <span>Social Media Content</span>
+            <span>Documentary-Style Videos</span>
           </div>
-        </div>
+        </article>
       </div>
     </section>
   );

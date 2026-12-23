@@ -73,24 +73,24 @@ export const SOCIAL_LINKS = [
     label: 'LMP Co-working Lounge',
     handle: '@lmpco.working.lounge',
     href: PROFILE.social.lmpCoworking,
-    description: 'Video editing & creative content reference',
+    description: 'Video editing & creative content',
   },
 ];
 
-export const CLIENT_REFERENCES = [
+export const COMPANIES_WORKED_WITH = [
   {
-    id: 'client-baroda-chronicles',
+    id: 'company-baroda-chronicles',
     name: 'Baroda Chronicles',
-    role: 'Video Editing & Creative Social Media Content',
-    note: '6 months experience creating engaging video content',
+    area: 'Video Editing & Creative Social Media Content',
+    note: '6 months contributing video editing and social media content',
     handle: '@the.baroda.chronicles',
     href: PROFILE.social.barodaChronicles,
   },
   {
-    id: 'client-lmp-coworking',
+    id: 'company-lmp-coworking',
     name: 'LMP Co-working Lounge',
-    role: 'Video Editing & Creative Content',
-    note: 'Contributed video editing and creative content for this Instagram page',
+    area: 'Organization Instagram Page',
+    note: 'Worked on content for this organization',
     handle: '@lmpco.working.lounge',
     href: PROFILE.social.lmpCoworking,
   },
@@ -207,29 +207,53 @@ export const TECHNICAL_CAPABILITIES = {
     ],
     pipeline: ['Panel UI', 'CSInterface', 'ExtendScript JSX', 'After Effects'],
   },
-  webDev: {
-    index: '02',
-    title: 'AI-Assisted Website Developer',
-    badge: 'Creative Web Workflow',
-    summary:
-      'I use AI-powered development tools and modern web workflows to design, build, and turn creative concepts into responsive, functional websites.',
-    tags: [
-      'AI-Assisted Website Development',
-      'Creative Website Design',
-      'Responsive Experiences',
-      'AI-Assisted Frontend',
-      'Concept to Live Site',
-    ],
-  },
 };
 
 export const VERIFIED_SOFTWARE_LIST = [
   'Adobe Premiere Pro',
   'Adobe After Effects',
+  'Google Flow',
+  'ChatGPT',
   'ExtendScript / JSX',
   'Adobe CEP',
   'HTML / CSS / JavaScript',
   'React',
+];
+
+export const PERSONAL_STRENGTH = {
+  eyebrow: 'Personal Strength',
+  title: 'Quick Learner',
+  titleAccent: '& Adaptive Creative.',
+  description:
+    'I am a quick learner, especially when it comes to subjects, tools and technologies related to my interests and passion. I enjoy exploring new creative techniques, understanding different workflows and adapting quickly to new challenges.',
+  highlights: [
+    'Quick learning of new creative tools',
+    'Adapting to different editing styles',
+    'Exploring new technologies and AI workflows',
+    'Learning through experimentation and practical projects',
+    'Adapting to new creative requirements',
+  ],
+};
+
+export const LANGUAGES = [
+  {
+    name: 'Gujarati',
+    level: 'Strong proficiency',
+    variant: 'strong',
+    note: null,
+  },
+  {
+    name: 'Hindi',
+    level: 'Strong proficiency',
+    variant: 'strong',
+    note: null,
+  },
+  {
+    name: 'English',
+    level: 'Good comprehension; developing spoken communication confidence',
+    variant: 'developing',
+    note: 'I can understand English content, instructions and technical information, but I am less confident when answering or speaking in English.',
+  },
 ];
 
 export const EXPERIENCE_TIMELINE = [

@@ -168,6 +168,215 @@
   color: var(--color-grey-on-dark);
 }
 
+/* Integrated AI-Assisted Creative Workflow Band */
+.ai-workflow-band {
+  margin-top: clamp(2.5rem, 5vw, 3.75rem);
+  padding: clamp(1.5rem, 3vw, 2.35rem);
+  border-radius: var(--radius-lg);
+  background-color: var(--color-charcoal-soft);
+  border: 1px solid var(--border-dark-strong);
+  display: grid;
+  gap: 1.5rem 2.5rem;
+  align-items: center;
+}
+
+@media (min-width: 900px) {
+  .ai-workflow-band {
+    grid-template-columns: 1.08fr 0.92fr;
+  }
+}
+
+.ai-wf-left {
+  display: grid;
+  gap: 0.75rem;
+}
+
+.ai-wf-title {
+  font-family: var(--font-display);
+  font-size: clamp(1.35rem, 2.4vw, 2rem);
+  font-weight: 600;
+  letter-spacing: -0.025em;
+  line-height: 1.12;
+  color: var(--color-ivory);
+}
+
+.ai-wf-desc {
+  max-width: 56ch;
+  font-size: 0.95rem;
+  line-height: 1.7;
+  color: var(--color-grey-on-dark);
+}
+
+.ai-wf-list {
+  list-style: none;
+  display: grid;
+  gap: 0.65rem;
+}
+
+.ai-wf-list li {
+  position: relative;
+  padding-left: 1.15rem;
+  font-size: 0.9rem;
+  line-height: 1.5;
+  color: var(--color-ivory);
+}
+
+.ai-wf-list li::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 0.56rem;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background-color: var(--color-copper);
+}
+
+/* Compact Personal Strength & Language Proficiency Row */
+.about-traits-grid {
+  margin-top: clamp(1.5rem, 3vw, 2rem);
+  display: grid;
+  gap: clamp(1.25rem, 2.5vw, 1.75rem);
+}
+
+@media (min-width: 900px) {
+  .about-traits-grid {
+    grid-template-columns: 1.15fr 0.85fr;
+  }
+}
+
+.about-trait-card {
+  display: grid;
+  align-content: start;
+  gap: 0.85rem;
+  padding: clamp(1.35rem, 2.6vw, 2rem);
+  border-radius: var(--radius-lg);
+  background-color: var(--color-charcoal-soft);
+  border: 1px solid var(--border-dark-strong);
+}
+
+.about-trait-title {
+  font-family: var(--font-display);
+  font-size: clamp(1.2rem, 1.9vw, 1.55rem);
+  font-weight: 600;
+  letter-spacing: -0.025em;
+  line-height: 1.18;
+  color: var(--color-ivory);
+}
+
+.about-trait-desc {
+  max-width: 58ch;
+  font-size: 0.92rem;
+  line-height: 1.66;
+  color: var(--color-grey-on-dark);
+}
+
+.about-trait-list {
+  list-style: none;
+  display: grid;
+  gap: 0.5rem;
+  padding-top: 0.25rem;
+}
+
+.about-trait-list li {
+  position: relative;
+  padding-left: 1.05rem;
+  font-size: 0.88rem;
+  line-height: 1.5;
+  color: var(--color-ivory);
+}
+
+.about-trait-list li::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 0.56rem;
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background-color: var(--color-copper);
+}
+
+/* Minimal Qualitative Language List (No fake scores/percentages) */
+.lang-list {
+  list-style: none;
+  display: grid;
+  padding-top: 0.15rem;
+}
+
+.lang-row {
+  display: grid;
+  gap: 0.3rem;
+  padding-block: 0.9rem;
+  border-bottom: 1px solid var(--border-dark);
+}
+
+.lang-row:first-child {
+  padding-top: 0.35rem;
+}
+
+.lang-row:last-child {
+  border-bottom: none;
+  padding-bottom: 0.15rem;
+}
+
+.lang-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+
+.lang-name {
+  font-family: var(--font-display);
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--color-ivory);
+}
+
+.lang-indicator {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
+}
+
+.lang-dot {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background-color: var(--color-copper);
+}
+
+.lang-row.is-developing .lang-dot {
+  background: linear-gradient(
+    90deg,
+    var(--color-copper) 50%,
+    rgba(241, 238, 231, 0.22) 50%
+  );
+  border: 1px solid var(--color-copper-border);
+}
+
+.lang-level {
+  font-family: var(--font-display);
+  font-size: 0.74rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  color: var(--color-copper-light);
+}
+
+.lang-row.is-developing .lang-level {
+  color: var(--color-ivory);
+}
+
+.lang-note {
+  font-size: 0.84rem;
+  line-height: 1.55;
+  color: var(--color-grey-on-dark);
+}
+
 /* Factual Highlights Strip */
 .about-highlights {
   margin-top: clamp(3rem, 6vw, 4.5rem);

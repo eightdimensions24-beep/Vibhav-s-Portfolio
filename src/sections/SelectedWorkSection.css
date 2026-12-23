@@ -132,6 +132,32 @@
   color: var(--color-grey);
 }
 
+/* Inline Software / Tool Pills (Consistent with MediaModal) */
+.sw-tools-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin-block: 0.25rem;
+}
+
+.sw-tool-pill {
+  padding: 0.24rem 0.62rem;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-light-strong);
+  background-color: var(--color-ivory-elevated);
+  font-family: var(--font-display);
+  font-size: 0.66rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  color: var(--color-charcoal);
+}
+
+.sw-tool-pill.on-dark {
+  border-color: rgba(200, 135, 69, 0.34);
+  background-color: rgba(200, 135, 69, 0.12);
+  color: var(--color-copper-light);
+}
+
 /* 01 — The Empty House (Full-Width 16:9 Cinema Feature) */
 .eh-featured-block {
   display: grid;
@@ -689,120 +715,57 @@
   transform: translate(2px, -2px);
 }
 
-/* Client References Row */
-.client-refs-block {
-  margin-top: clamp(2.75rem, 5vw, 4rem);
+/* Adaptive Video Editing Callout */
+.adaptive-editing-card {
+  margin-top: clamp(2.5rem, 4.5vw, 3.75rem);
+  padding: clamp(1.5rem, 3vw, 2.35rem);
+  border-radius: 18px;
+  background-color: var(--color-charcoal);
+  border: 1px solid rgba(200, 135, 69, 0.34);
+  color: var(--color-ivory);
   display: grid;
   gap: 0.9rem;
 }
 
-.client-refs-label {
+.adaptive-kicker {
   font-family: var(--font-display);
-  font-size: 0.7rem;
+  font-size: 0.68rem;
   font-weight: 700;
   letter-spacing: 0.16em;
   text-transform: uppercase;
-  color: #9e5f20;
+  color: var(--color-copper);
 }
 
-.client-refs-grid {
-  display: grid;
-  grid-template-columns: 1fr;
-  gap: 1rem;
-}
-
-@media (min-width: 720px) {
-  .client-refs-grid {
-    grid-template-columns: repeat(2, 1fr);
-  }
-}
-
-.client-ref-card {
-  display: flex;
-  flex-direction: column;
-  gap: 0.45rem;
-  padding: 1.25rem 1.45rem;
-  border-radius: var(--radius-md);
-  background-color: var(--color-ivory-elevated);
-  border: 1px solid var(--border-light-strong);
-  transition: border-color 0.3s ease, transform 0.35s var(--ease-expo),
-    background-color 0.3s ease, color 0.3s ease;
-}
-
-.client-ref-card:hover {
-  transform: translateY(-3px);
-  background-color: var(--color-charcoal);
-  border-color: var(--color-charcoal);
-  color: var(--color-ivory);
-}
-
-.client-ref-head {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 0.75rem;
-}
-
-.client-ref-head h3 {
+.adaptive-title {
   font-family: var(--font-display);
-  font-size: 1.15rem;
+  font-size: clamp(1.3rem, 2.4vw, 1.95rem);
   font-weight: 600;
-  letter-spacing: -0.015em;
+  letter-spacing: -0.025em;
+  color: var(--color-ivory);
+  line-height: 1.15;
 }
 
-.client-ref-arrow {
-  width: 17px;
-  height: 17px;
-  color: #a36120;
-  flex-shrink: 0;
-  transition: transform 0.3s var(--ease-expo), color 0.25s ease;
-}
-
-.client-ref-card:hover .client-ref-arrow {
-  color: var(--color-copper-light);
-  transform: translate(3px, -3px);
-}
-
-.client-ref-role {
-  font-size: 0.88rem;
-  font-weight: 500;
-  color: #9e5f20;
-}
-
-.client-ref-card:hover .client-ref-role {
-  color: var(--color-copper-light);
-}
-
-.client-ref-foot {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: baseline;
-  justify-content: space-between;
-  gap: 0.5rem 1rem;
-  margin-top: 0.35rem;
-  padding-top: 0.65rem;
-  border-top: 1px solid var(--border-light);
-}
-
-.client-ref-card:hover .client-ref-foot {
-  border-top-color: var(--border-dark);
-}
-
-.client-ref-note {
-  font-size: 0.82rem;
-  color: var(--color-grey-on-light);
-}
-
-.client-ref-card:hover .client-ref-note {
+.adaptive-desc {
+  max-width: 72ch;
+  font-size: 0.96rem;
+  line-height: 1.72;
   color: var(--color-grey-on-dark);
 }
 
-.client-ref-handle {
-  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
-  font-size: 0.74rem;
-  color: var(--color-charcoal);
+.adaptive-pillars {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  padding-top: 0.35rem;
 }
 
-.client-ref-card:hover .client-ref-handle {
-  color: var(--color-ivory);
+.adaptive-pillars span {
+  padding: 0.34rem 0.78rem;
+  border-radius: var(--radius-pill);
+  border: 1px solid rgba(241, 238, 231, 0.14);
+  background-color: rgba(255, 255, 255, 0.03);
+  font-family: var(--font-display);
+  font-size: 0.7rem;
+  font-weight: 600;
+  color: var(--color-copper-light);
 }

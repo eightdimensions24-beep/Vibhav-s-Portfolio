@@ -1,6 +1,8 @@
 import React from 'react';
 import {
   ABOUT_HIGHLIGHTS,
+  LANGUAGES,
+  PERSONAL_STRENGTH,
   PRIORITY_DISCIPLINES,
   PROFILE,
   VERIFIED_SOFTWARE_LIST,
@@ -90,6 +92,70 @@ export default function AboutSection() {
               </div>
             ))}
           </div>
+        </div>
+
+        {/* Integrated AI-Assisted Creative Workflow Block */}
+        <article className="ai-workflow-band" data-reveal>
+          <div className="ai-wf-left">
+            <span className="about-block-label">Creative Workflow</span>
+            <h3 className="ai-wf-title">
+              TRADITIONAL EDITING.{' '}
+              <em className="serif-accent about-accent">AI-Powered Workflow.</em>
+            </h3>
+            <p className="ai-wf-desc">
+              I combine creative editing skills with AI-powered tools to develop visual
+              concepts, generate content, build engaging stories and create modern
+              digital experiences.
+            </p>
+          </div>
+          <ul className="ai-wf-list">
+            <li>AI-assisted video production &amp; generated visual storytelling</li>
+            <li>AI-assisted footage and scene creation</li>
+            <li>AI-assisted website development</li>
+            <li>Combining traditional editing techniques with AI tools</li>
+            <li>Accelerating creative workflows &amp; exploring new visual possibilities</li>
+          </ul>
+        </article>
+
+        {/* Compact Personal Strength & Language Proficiency Row */}
+        <div className="about-traits-grid" data-reveal>
+          <article className="about-trait-card">
+            <span className="about-block-label">{PERSONAL_STRENGTH.eyebrow}</span>
+            <h3 className="about-trait-title">
+              {PERSONAL_STRENGTH.title}{' '}
+              <em className="serif-accent about-accent">
+                {PERSONAL_STRENGTH.titleAccent}
+              </em>
+            </h3>
+            <p className="about-trait-desc">{PERSONAL_STRENGTH.description}</p>
+            <ul className="about-trait-list">
+              {PERSONAL_STRENGTH.highlights.map((item) => (
+                <li key={item}>{item}</li>
+              ))}
+            </ul>
+          </article>
+
+          <article className="about-trait-card">
+            <span className="about-block-label">Language Proficiency</span>
+            <h3 className="about-trait-title">
+              Languages <em className="serif-accent about-accent">overview.</em>
+            </h3>
+
+            <ul className="lang-list">
+              {LANGUAGES.map((lang) => (
+                <li key={lang.name} className={`lang-row is-${lang.variant}`}>
+                  <div className="lang-top">
+                    <span className="lang-name">{lang.name}</span>
+                    <span className="lang-indicator" aria-hidden="true">
+                      <span className="lang-dot" />
+                    </span>
+                  </div>
+                  <p className="lang-level">{lang.level}</p>
+                  {lang.note ? <p className="lang-note">{lang.note}</p> : null}
+                </li>
+              ))}
+            </ul>
+          </article>
         </div>
 
         {/* Factual Highlight Strip */}

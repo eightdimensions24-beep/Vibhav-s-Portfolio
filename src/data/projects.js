@@ -30,7 +30,7 @@ export const PROJECT_EMPTY_HOUSE = {
   src: '/assets/projects/reels/the-empty-house.mp4',
   poster: '/assets/projects/thumbnails/the-empty-house.webp',
   role: 'AI Storytelling & Video Editor',
-  tools: ['AI-Assisted Storytelling', 'Adobe Premiere Pro', 'Sound & Pacing'],
+  tools: ['Adobe Premiere Pro', 'Google Flow', 'ChatGPT'],
   description:
     'A widescreen AI storytelling short film following quiet homecoming moments, memories, and warm golden-hour atmosphere — shaped through pacing, visual continuity, and sound design.',
 };
@@ -48,8 +48,8 @@ export const PROJECT_TALKING_HEAD = {
   mediaType: 'video',
   src: '/assets/projects/reels/ai-podcast-edit.mp4',
   poster: '/assets/projects/thumbnails/ai-podcast-edit.webp',
-  role: 'Video Editor',
-  tools: ['Adobe Premiere Pro', 'Captions & Visual Elements'],
+  role: 'Video Editor & Motion Graphics',
+  tools: ['Adobe After Effects', 'Adobe Premiere Pro', 'Captions & Visual Elements'],
   description:
     'Podcast-style talking-head edit built on AI-generated raw footage — edited with pacing cuts, captions, and supporting visual elements rather than real recorded footage.',
 };
@@ -68,7 +68,7 @@ export const PROJECT_AI_INFLUENCER = {
   src: '/assets/projects/reels/ai-influencer-edit.mp4',
   poster: '/assets/projects/thumbnails/ai-influencer-edit.webp',
   role: 'Video Editor & AI Production',
-  tools: ['AI-Assisted Footage', 'Adobe Premiere Pro'],
+  tools: ['Adobe Premiere Pro', 'Google Flow', 'ChatGPT'],
   description:
     'Vertical 4K-sourced AI influencer edit combining mirror-recording framing, golden portrait close-ups, and heritage corridor visuals.',
 };
@@ -87,7 +87,7 @@ export const PROJECT_RESTAURANT = {
   src: '/assets/projects/reels/restaurant-reel.mp4',
   poster: '/assets/projects/thumbnails/restaurant-reel.webp',
   role: 'Video Editor',
-  tools: ['Adobe Premiere Pro', 'Speed Ramping'],
+  tools: ['Adobe Premiere Pro', 'Adobe After Effects', 'Speed Ramping'],
   description:
     'Promotional restaurant and catering reel combining speed-ramp pacing, venue ambiance, buffet spreads, and live wok-flame cooking.',
 };
@@ -106,7 +106,7 @@ export const PROJECT_COOKING = {
   src: '/assets/projects/reels/cooking-reel.mp4',
   poster: '/assets/projects/thumbnails/cooking-reel.webp',
   role: 'Video Editor',
-  tools: ['Adobe Premiere Pro'],
+  tools: ['Adobe Premiere Pro', 'Adobe After Effects'],
   description:
     'Vertical culinary reel capturing sizzling pan prep, simmering sauce, and final flatbread plating.',
 };
@@ -125,8 +125,8 @@ export const AUTOMOTIVE_COLLECTION = [
     mediaType: 'video',
     src: '/assets/projects/reels/car-reel-1.webm',
     poster: '/assets/projects/thumbnails/car-reel-1.webp',
-    role: 'Video Editor',
-    tools: ['Adobe Premiere Pro', 'Speed Ramping'],
+    role: 'Video Editor & Motion Graphics',
+    tools: ['Adobe After Effects', 'Adobe Premiere Pro', 'Speed Ramping'],
     description:
       'High-energy automotive showreel featuring rapid speed ramps and fiery wheel-rim transition effects.',
   },
@@ -143,8 +143,8 @@ export const AUTOMOTIVE_COLLECTION = [
     mediaType: 'video',
     src: '/assets/projects/reels/car-reel-2.mp4',
     poster: '/assets/projects/thumbnails/car-reel-2.webp',
-    role: 'Video Editor',
-    tools: ['Adobe Premiere Pro', 'Speed Ramping'],
+    role: 'Video Editor & Motion Graphics',
+    tools: ['Adobe After Effects', 'Adobe Premiere Pro', 'Speed Ramping'],
     description:
       'Outdoor lakeside automotive edit highlighting smooth speed-ramp pacing across exterior angles and glowing headlight details.',
   },
@@ -162,7 +162,7 @@ export const AUTOMOTIVE_COLLECTION = [
     src: '/assets/projects/reels/car-reel-3.mp4',
     poster: '/assets/projects/thumbnails/car-reel-3.webp',
     role: 'Video Editor & Motion Graphics',
-    tools: ['Adobe Premiere Pro', 'Adobe After Effects', 'Speed Ramping'],
+    tools: ['Adobe After Effects', 'Adobe Premiere Pro', 'Speed Ramping'],
     description:
       'Rooftop Audi R8 edit pairing 60fps speed ramps with masked cutout car transitions.',
   },
@@ -182,7 +182,7 @@ export const PROJECT_LIT_AND_CO = {
   src: '/assets/projects/reels/lit-and-co.mp4',
   poster: '/assets/projects/thumbnails/lit-and-co.webp',
   role: 'AI Production & Video Editing',
-  tools: ['AI-Assisted Visuals', 'Adobe Premiere Pro'],
+  tools: ['Adobe Premiere Pro', 'Adobe After Effects', 'AI-Assisted Visuals'],
   description:
     'Illustrated-style AI-assisted café launch promo blending warm barista moments, sunlit interiors, and coffee swirl visuals (audio loudness normalized for web playback).',
 };
@@ -201,7 +201,7 @@ export const PROJECT_CHARGE_ZONE = {
   src: '/assets/charge-zone/charge-zone.mp4',
   poster: '/assets/charge-zone/charge-zone.webp',
   role: 'AI Video Production & Compositing',
-  tools: ['AI-Assisted Animation', 'Adobe After Effects', 'Sound Normalization'],
+  tools: ['Adobe After Effects', 'AI-Assisted Animation', 'Sound Normalization'],
   description:
     'Creative project where AI was used to bring a giant painted wall mural to life — transitioning from real scaffolding and brushwork into vibrant animated storytelling.',
 };
@@ -231,13 +231,15 @@ export const WEBSITE_PROJECTS = [
     order: '02',
     title: 'Starlit Solitaire',
     category: 'AI-Assisted Website Development',
+    status: 'IN DEVELOPMENT',
+    statusNote: 'Work in Progress',
     liveUrl: 'https://starlitsolitairee.vercel.app/',
     domainLabel: 'starlitsolitairee.vercel.app',
     screenshot: '/assets/websites/starlit-solitaire.webp',
     alt: 'Live screenshot of the Starlit Solitaire 3D virtual jewellery boutique',
     tagline: '3D Virtual Jewellery Boutique',
     description:
-      'Developed using AI-assisted workflows and creative development tools — an immersive 3D virtual jewellery boutique showcasing lab-grown diamond rings, earrings, necklaces, pendants, and bracelets with day/night lighting, directory, and guided tour controls.',
+      'An ongoing website development project for Starlit Solitaire. Currently working on building and refining the website experience.',
     theme: 'luxury',
   },
 ];

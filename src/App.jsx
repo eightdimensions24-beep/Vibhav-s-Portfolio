@@ -5,6 +5,7 @@ import CustomCursor from './components/CustomCursor';
 import ScrollProgress from './components/ScrollProgress';
 import Navbar from './components/Navbar';
 import MediaModal from './components/MediaModal';
+import ExtensionsShowcaseModal from './components/ExtensionsShowcaseModal';
 import HeroSection from './sections/HeroSection';
 import MarqueeStrip from './sections/MarqueeStrip';
 import SelectedWorkSection from './sections/SelectedWorkSection';
@@ -21,6 +22,8 @@ export default function App() {
   const [heroReady, setHeroReady] = useState(false);
   const [showPreloader, setShowPreloader] = useState(true);
   const [modal, setModal] = useState(null);
+  const [extensionsOpen, setExtensionsOpen] = useState(false);
+  const [focusExtId, setFocusExtId] = useState(null);
 
   const handlePreloaderComplete = useCallback(() => {
     setHeroReady(true);
@@ -47,6 +50,15 @@ export default function App() {
     setModal(null);
   }, []);
 
+  const handleOpenExtensions = useCallback((extId = null) => {
+    setFocusExtId(extId);
+    setExtensionsOpen(true);
+  }, []);
+
+  const handleCloseExtensions = useCallback(() => {
+    setExtensionsOpen(false);
+  }, []);
+
   return (
     <div ref={appRef}>
       <a href="#main-content" className="skip-link">
@@ -70,8 +82,8 @@ export default function App() {
         <WebsiteProjectsSection />
         {/* 4. Motion Graphics (Intermediate+) */}
         <MotionGraphicsSection />
-        {/* 4. Technical Capabilities (AE Extensions & Secondary Web Dev) */}
-        <CapabilitiesSection />
+        {/* 5. Technical Capabilities (AE Extensions Compact Row & Showcase Trigger) */}
+        <CapabilitiesSection onOpenExtensions={handleOpenExtensions} />
         {/* 5. About (Pure Typography, No Duplicate Portrait) */}
         <AboutSection />
         {/* 6. Experience & Education */}
@@ -83,6 +95,11 @@ export default function App() {
       <ContactSection />
 
       <MediaModal modal={modal} onClose={handleCloseModal} />
+      <ExtensionsShowcaseModal
+        isOpen={extensionsOpen}
+        initialFocusId={focusExtId}
+        onClose={handleCloseExtensions}
+      />
     </div>
   );
 }

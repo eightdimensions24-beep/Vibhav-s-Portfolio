@@ -186,6 +186,126 @@
   transform: translate(2px, -2px);
 }
 
+/* Companies I've Worked With */
+.companies-block {
+  margin-top: clamp(3rem, 6vw, 4.75rem);
+  padding-top: clamp(2rem, 4vw, 3rem);
+  border-top: 1px solid var(--border-light-strong);
+  display: grid;
+  gap: 1.5rem;
+}
+
+.companies-grid {
+  display: grid;
+  gap: 1.25rem;
+}
+
+@media (min-width: 720px) {
+  .companies-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+.company-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+  padding: 1.45rem 1.65rem;
+  border-radius: var(--radius-md);
+  background-color: var(--color-ivory-elevated);
+  border: 1px solid var(--border-light-strong);
+  transition: border-color 0.3s ease, transform 0.35s var(--ease-expo),
+    background-color 0.3s ease, color 0.3s ease;
+}
+
+.company-card:hover {
+  transform: translateY(-3px);
+  background-color: var(--color-charcoal);
+  border-color: var(--color-charcoal);
+  color: var(--color-ivory);
+}
+
+.company-card-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+
+.company-name {
+  font-family: var(--font-display);
+  font-size: 1.2rem;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  color: var(--color-charcoal);
+  transition: color 0.25s ease;
+}
+
+.company-card:hover .company-name {
+  color: var(--color-ivory);
+}
+
+.company-arrow {
+  width: 17px;
+  height: 17px;
+  color: #a36120;
+  flex-shrink: 0;
+  transition: transform 0.3s var(--ease-expo), color 0.25s ease;
+}
+
+.company-card:hover .company-arrow {
+  color: var(--color-copper-light);
+  transform: translate(3px, -3px);
+}
+
+.company-area {
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: #9e5f20;
+  transition: color 0.25s ease;
+}
+
+.company-card:hover .company-area {
+  color: var(--color-copper-light);
+}
+
+.company-card-foot {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.5rem 1rem;
+  margin-top: auto;
+  padding-top: 0.75rem;
+  border-top: 1px solid var(--border-light);
+  transition: border-color 0.25s ease;
+}
+
+.company-card:hover .company-card-foot {
+  border-top-color: var(--border-dark);
+}
+
+.company-note {
+  font-size: 0.84rem;
+  color: var(--color-grey-on-light);
+  transition: color 0.25s ease;
+}
+
+.company-card:hover .company-note {
+  color: var(--color-grey-on-dark);
+}
+
+.company-handle {
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 0.74rem;
+  color: var(--color-charcoal);
+  transition: color 0.25s ease;
+}
+
+.company-card:hover .company-handle {
+  color: var(--color-ivory);
+}
+
 /* Education companion block */
 .education-block {
   margin-top: clamp(3rem, 6vw, 4.75rem);
