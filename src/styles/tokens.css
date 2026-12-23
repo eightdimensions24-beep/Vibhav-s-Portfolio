@@ -1,0 +1,51 @@
+:root {
+  /* Core Palette — Strict Brand Colors */
+  --color-charcoal: #17191b;
+  --color-charcoal-soft: #1f2225;
+  --color-charcoal-elevated: #24282c;
+  --color-ivory: #f1eee7;
+  --color-ivory-soft: #e8e3d9;
+  --color-ivory-elevated: #f7f5f0;
+  --color-copper: #c88745;
+  --color-copper-light: #d99b5d;
+  --color-copper-muted: rgba(200, 135, 69, 0.14);
+  --color-copper-border: rgba(200, 135, 69, 0.36);
+  --color-grey: #858585;
+  --color-grey-on-dark: #b3aea6;
+  --color-grey-on-light: #595753;
+
+  /* Hairlines */
+  --border-dark: rgba(241, 238, 231, 0.12);
+  --border-dark-strong: rgba(241, 238, 231, 0.24);
+  --border-light: rgba(23, 25, 27, 0.12);
+  --border-light-strong: rgba(23, 25, 27, 0.24);
+
+  /* Typography — Locally Bundled via @fontsource */
+  --font-display: 'Space Grotesk Variable', 'Space Grotesk', system-ui, sans-serif;
+  --font-serif: 'Instrument Serif', Georgia, serif;
+  --font-body: 'Inter Variable', 'Inter', system-ui, -apple-system, sans-serif;
+
+  /* Sizing & Layout */
+  --container-max: 1440px;
+  --gutter: clamp(1.25rem, 4vw, 4rem);
+  --section-pad: clamp(4.5rem, 9vw, 9rem);
+  --nav-height: 76px;
+
+  /* Radii */
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --radius-lg: 20px;
+  --radius-pill: 999px;
+
+  /* Easing */
+  --ease-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-smooth: cubic-bezier(0.25, 0.46, 0.45, 0.94);
+
+  /* Layering */
+  --z-base: 1;
+  --z-nav: 40;
+  --z-menu: 50;
+  --z-modal: 70;
+  --z-preloader: 90;
+  --z-cursor: 100;
+}

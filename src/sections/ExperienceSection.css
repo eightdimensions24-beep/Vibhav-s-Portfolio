@@ -1,0 +1,243 @@
+.exp-accent {
+  color: var(--color-copper);
+  font-size: 1.08em;
+}
+
+.exp-timeline {
+  position: relative;
+  display: grid;
+  gap: clamp(1.75rem, 3.5vw, 2.75rem);
+  padding-left: clamp(2rem, 4.5vw, 3.5rem);
+}
+
+.exp-spine-track {
+  position: absolute;
+  top: 12px;
+  bottom: 12px;
+  left: 9px;
+  width: 2px;
+  background-color: var(--border-light-strong);
+  overflow: hidden;
+}
+
+.exp-spine-fill {
+  width: 100%;
+  height: 100%;
+  background-color: var(--color-copper);
+  transform-origin: top center;
+  transform: scaleY(0);
+}
+
+.exp-item {
+  position: relative;
+}
+
+.exp-node {
+  position: absolute;
+  top: 26px;
+  left: calc(-1 * clamp(2rem, 4.5vw, 3.5rem) + 1px);
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background-color: var(--color-ivory);
+  border: 2px solid var(--color-copper);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.exp-node-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background-color: var(--color-charcoal);
+}
+
+.exp-card {
+  background-color: var(--color-ivory-elevated);
+  border: 1px solid var(--border-light-strong);
+  border-radius: var(--radius-lg);
+  padding: clamp(1.4rem, 3vw, 2.4rem);
+  display: grid;
+  gap: 0.9rem;
+  transition: border-color 0.35s ease, transform 0.45s var(--ease-expo);
+}
+
+.exp-card:hover {
+  border-color: var(--color-copper);
+  transform: translateY(-3px);
+}
+
+.exp-card-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+
+.exp-meta-left {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.exp-index {
+  font-family: var(--font-display);
+  font-size: 0.76rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  color: #a96725;
+}
+
+.exp-duration-pill {
+  padding: 0.3rem 0.78rem;
+  border-radius: var(--radius-pill);
+  background-color: var(--color-charcoal);
+  color: var(--color-ivory);
+  font-family: var(--font-display);
+  font-size: 0.68rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.exp-period {
+  font-family: var(--font-display);
+  font-size: 0.84rem;
+  font-weight: 600;
+  color: var(--color-charcoal);
+}
+
+.exp-org {
+  font-family: var(--font-display);
+  font-size: clamp(1.45rem, 2.6vw, 2.1rem);
+  font-weight: 600;
+  letter-spacing: -0.025em;
+  color: var(--color-charcoal);
+  text-transform: uppercase;
+}
+
+.exp-role {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: clamp(1.15rem, 1.8vw, 1.45rem);
+  color: #9e5f20;
+}
+
+.exp-summary {
+  max-width: 66ch;
+  font-size: 0.96rem;
+  line-height: 1.72;
+  color: var(--color-grey-on-light);
+}
+
+.exp-footer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding-top: 0.85rem;
+  border-top: 1px solid var(--border-light);
+}
+
+.exp-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+}
+
+.exp-tag {
+  padding: 0.34rem 0.75rem;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-light-strong);
+  font-family: var(--font-display);
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  color: var(--color-charcoal);
+}
+
+.exp-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-family: var(--font-display);
+  font-size: 0.76rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #9e5f20;
+  transition: color 0.25s ease;
+}
+
+.exp-link svg {
+  width: 15px;
+  height: 15px;
+  transition: transform 0.3s var(--ease-expo);
+}
+
+.exp-link:hover {
+  color: var(--color-charcoal);
+}
+
+.exp-link:hover svg {
+  transform: translate(2px, -2px);
+}
+
+/* Education companion block */
+.education-block {
+  margin-top: clamp(3rem, 6vw, 4.75rem);
+  padding-top: clamp(2rem, 4vw, 3rem);
+  border-top: 1px solid var(--border-light-strong);
+  display: grid;
+  gap: 1.5rem;
+}
+
+.education-grid {
+  display: grid;
+  gap: 1.25rem;
+}
+
+@media (min-width: 720px) {
+  .education-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+.edu-card {
+  padding: 1.5rem 1.75rem;
+  border-radius: var(--radius-md);
+  background-color: var(--color-ivory-soft);
+  border: 1px solid var(--border-light-strong);
+  display: grid;
+  gap: 0.35rem;
+}
+
+.edu-year {
+  font-family: var(--font-display);
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  color: #9e5f20;
+}
+
+.edu-degree {
+  font-family: var(--font-display);
+  font-size: 1.22rem;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  color: var(--color-charcoal);
+}
+
+.edu-inst {
+  font-size: 0.96rem;
+  font-weight: 600;
+  color: var(--color-charcoal);
+}
+
+.edu-meta {
+  font-size: 0.86rem;
+  color: var(--color-grey-on-light);
+}

@@ -1,0 +1,214 @@
+.cap-accent {
+  color: var(--color-copper);
+  font-size: 1.08em;
+}
+
+.cap-ae-panel {
+  background-color: var(--color-ivory-elevated);
+  border: 1px solid var(--border-light-strong);
+  border-radius: var(--radius-lg);
+  padding: clamp(1.4rem, 3vw, 2.5rem);
+  display: grid;
+  gap: 1.75rem;
+  margin-bottom: 1.25rem;
+}
+
+.cap-ae-top {
+  display: grid;
+  gap: 1.75rem;
+  align-items: center;
+}
+
+@media (min-width: 980px) {
+  .cap-ae-top {
+    grid-template-columns: 1.15fr 0.85fr;
+  }
+}
+
+.cap-ae-left {
+  display: grid;
+  gap: 0.85rem;
+}
+
+.cap-meta-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.7rem;
+}
+
+.cap-idx {
+  font-family: var(--font-display);
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  color: var(--color-copper);
+}
+
+.cap-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.28rem 0.75rem;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--color-copper-border);
+  background-color: var(--color-copper-muted);
+  color: var(--color-copper-light);
+  font-family: var(--font-display);
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.cap-title {
+  font-family: var(--font-display);
+  font-size: clamp(1.5rem, 2.6vw, 2.15rem);
+  font-weight: 600;
+  letter-spacing: -0.025em;
+  color: var(--color-charcoal);
+}
+
+.cap-summary {
+  max-width: 56ch;
+  font-size: 0.96rem;
+  line-height: 1.68;
+  color: var(--color-grey-on-light);
+}
+
+.cap-pipeline-box {
+  background-color: var(--color-charcoal);
+  border: 1px solid rgba(23, 25, 27, 0.14);
+  border-radius: var(--radius-md);
+  padding: 1.2rem;
+  display: grid;
+  gap: 0.9rem;
+}
+
+.cap-pipe-label {
+  font-family: var(--font-display);
+  font-size: 0.66rem;
+  font-weight: 600;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--color-grey);
+}
+
+.cap-pipe-row {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  gap: 0.55rem 0.5rem;
+}
+
+.cap-pipe-step {
+  padding: 0.5rem 0.8rem;
+  border-radius: var(--radius-sm);
+  border: 1px solid rgba(241, 238, 231, 0.14);
+  background-color: rgba(255, 255, 255, 0.035);
+  font-family: var(--font-display);
+  font-size: 0.76rem;
+  font-weight: 600;
+  color: var(--color-ivory);
+  text-align: center;
+}
+
+.cap-pipe-arrow:nth-of-type(4) {
+  display: none;
+}
+
+.cap-pipe-arrow {
+  color: var(--color-copper);
+  font-size: 0.85rem;
+}
+
+.cap-points-grid {
+  list-style: none;
+  display: grid;
+  gap: 0.8rem 1.75rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--border-light);
+}
+
+@media (min-width: 740px) {
+  .cap-points-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+.cap-point-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.65rem;
+  font-size: 0.92rem;
+  line-height: 1.55;
+  color: var(--color-charcoal);
+}
+
+.cap-point-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background-color: var(--color-copper);
+  flex-shrink: 0;
+  margin-top: 0.55rem;
+}
+
+/* Simple Secondary Website Development Card */
+.cap-web-row {
+  padding: clamp(1.25rem, 2.5vw, 1.85rem);
+  border-radius: var(--radius-md);
+  background-color: var(--color-ivory-soft);
+  border: 1px solid var(--border-light-strong);
+  display: grid;
+  gap: 0.85rem;
+}
+
+.cap-web-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem 1rem;
+}
+
+.cap-web-title {
+  font-family: var(--font-display);
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: var(--color-charcoal);
+}
+
+.cap-web-badge {
+  font-family: var(--font-display);
+  font-size: 0.66rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  padding: 0.22rem 0.65rem;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--border-light-strong);
+  color: var(--color-grey-on-light);
+}
+
+.cap-web-summary {
+  max-width: 68ch;
+  font-size: 0.92rem;
+  line-height: 1.65;
+  color: var(--color-grey-on-light);
+}
+
+.cap-web-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+}
+
+.cap-web-tag {
+  padding: 0.3rem 0.7rem;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-light-strong);
+  background-color: var(--color-ivory-elevated);
+  font-family: var(--font-display);
+  font-size: 0.7rem;
+  color: var(--color-charcoal);
+}

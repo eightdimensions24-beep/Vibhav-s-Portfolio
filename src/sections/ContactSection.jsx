@@ -1,0 +1,179 @@
+import React from 'react';
+import { PROFILE, SOCIAL_LINKS } from '../data/portfolio';
+import {
+  IconArrowUp,
+  IconArrowUpRight,
+  IconLinkedIn,
+  IconMail,
+  IconPhone,
+  IconSocialById,
+  IconWhatsApp,
+} from '../components/Icons';
+import './ContactSection.css';
+
+const DIRECT_CHANNELS = [
+  {
+    id: 'email',
+    label: 'Email',
+    value: PROFILE.contact.email,
+    href: PROFILE.contact.emailHref,
+    note: 'Project briefs & collaboration enquiries',
+    external: false,
+    Icon: IconMail,
+  },
+  {
+    id: 'phone',
+    label: 'Phone',
+    value: PROFILE.contact.phoneDisplay,
+    href: PROFILE.contact.phoneHref,
+    note: 'Call directly for video editing enquiries',
+    external: false,
+    Icon: IconPhone,
+  },
+  {
+    id: 'whatsapp',
+    label: 'WhatsApp',
+    value: PROFILE.contact.whatsappDisplay,
+    href: PROFILE.contact.whatsappHref,
+    note: 'Quick chat on WhatsApp',
+    external: true,
+    Icon: IconWhatsApp,
+  },
+  {
+    id: 'linkedin',
+    label: 'LinkedIn',
+    value: 'vibhav-patel-18071a273',
+    href: PROFILE.contact.linkedinHref,
+    note: 'Connect professionally on LinkedIn',
+    external: true,
+    Icon: IconLinkedIn,
+  },
+];
+
+export default function ContactSection() {
+  return (
+    <footer id="contact" className="section-light contact-section">
+      <div className="container">
+        <div className="contact-hero">
+          <span className="eyebrow" data-reveal>
+            09 / Contact
+          </span>
+
+          <h2 className="contact-headline display-heading">
+            <span className="reveal-mask">
+              <span className="reveal-mask-inner" data-reveal-line>
+                HAVE A PROJECT
+              </span>
+            </span>
+            <span className="reveal-mask">
+              <span className="reveal-mask-inner" data-reveal-line data-reveal-delay="0.08">
+                IN <em className="serif-accent contact-accent">mind?</em>
+              </span>
+            </span>
+          </h2>
+
+          <p className="contact-copy" data-reveal data-reveal-delay="0.14">
+            Looking for a video editor or creative partner for your next project?
+            Let&apos;s connect and bring your ideas to life.
+          </p>
+
+          <div className="contact-cta-row" data-reveal data-reveal-delay="0.18">
+            <a
+              href={PROFILE.contact.emailHref}
+              className="btn btn-primary"
+              data-cursor="MAIL"
+            >
+              <IconMail />
+              <span>Start a Project</span>
+              <IconArrowUpRight />
+            </a>
+            <a
+              href={PROFILE.contact.whatsappHref}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="btn btn-outline-light"
+              data-cursor="CHAT"
+            >
+              <IconWhatsApp />
+              <span>Chat on WhatsApp</span>
+              <IconArrowUpRight />
+            </a>
+          </div>
+        </div>
+
+        {/* Direct Verified Contact Details */}
+        <div className="direct-contact-grid" data-reveal-group>
+          {DIRECT_CHANNELS.map(({ id, label, value, href, note, external, Icon }) => (
+            <a
+              key={id}
+              href={href}
+              {...(external ? { target: '_blank', rel: 'noopener noreferrer' } : {})}
+              className="direct-contact-card"
+              data-reveal-card
+              data-cursor={external ? 'OPEN' : 'CALL'}
+            >
+              <div className="direct-card-top">
+                <span className="direct-icon-wrap" aria-hidden="true">
+                  <Icon />
+                </span>
+                <IconArrowUpRight className="direct-arrow" />
+              </div>
+              <span className="direct-label">{label}</span>
+              <span className="direct-value">{value}</span>
+              <span className="direct-note">{note}</span>
+            </a>
+          ))}
+        </div>
+
+        {/* Social & Work References Row */}
+        <div className="social-section-block">
+          <span className="social-section-label">Channels &amp; Work References</span>
+          <div className="social-grid" data-reveal-group>
+            {SOCIAL_LINKS.map((item) => (
+              <a
+                key={item.id}
+                href={item.href}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="social-card"
+                data-reveal-card
+                data-cursor="OPEN"
+              >
+                <div className="social-card-top">
+                  <span className="social-icon-wrap" aria-hidden="true">
+                    <IconSocialById id={item.id} />
+                  </span>
+                  <IconArrowUpRight className="social-arrow" />
+                </div>
+                <h3 className="social-label">{item.label}</h3>
+                <p className="social-handle">{item.handle}</p>
+                <p className="social-desc">{item.description}</p>
+              </a>
+            ))}
+          </div>
+        </div>
+
+        {/* Footer Baseline */}
+        <div className="site-footer-bottom">
+          <div className="footer-left">
+            <span className="footer-brand">
+              {PROFILE.name}
+              <span className="footer-dot">.</span>
+            </span>
+            <span className="footer-location">{PROFILE.location}</span>
+          </div>
+
+          <p className="footer-copy">
+            © {new Date().getFullYear()} {PROFILE.name}. Built locally with React, Vite
+            &amp; GSAP.
+          </p>
+
+          <a href="#hero" className="back-to-top" aria-label="Back to top">
+            <span>Top</span>
+            <IconArrowUp />
+          </a>
+        </div>
+      </div>
+    </footer>
+  );
+}
