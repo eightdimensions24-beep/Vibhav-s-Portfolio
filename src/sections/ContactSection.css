@@ -150,6 +150,11 @@
   padding-block: clamp(2.25rem, 4.5vw, 3.25rem);
 }
 
+.social-section-header {
+  display: grid;
+  gap: 0.35rem;
+}
+
 .social-section-label {
   font-family: var(--font-display);
   font-size: 0.7rem;
@@ -159,21 +164,21 @@
   color: #9e5f20;
 }
 
+.social-section-sub {
+  font-size: 0.86rem;
+  color: var(--color-grey-on-light);
+  max-width: 60ch;
+}
+
 .social-grid {
   display: grid;
   grid-template-columns: 1fr;
   gap: 1rem;
 }
 
-@media (min-width: 600px) {
+@media (min-width: 640px) {
   .social-grid {
     grid-template-columns: repeat(2, 1fr);
-  }
-}
-
-@media (min-width: 1120px) {
-  .social-grid {
-    grid-template-columns: repeat(5, 1fr);
   }
 }
 
@@ -202,7 +207,39 @@
   display: flex;
   align-items: center;
   justify-content: space-between;
+  gap: 0.6rem;
   margin-bottom: 0.3rem;
+}
+
+.social-card-top-right {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+}
+
+.social-role-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.22rem 0.62rem;
+  border-radius: var(--radius-pill);
+  background-color: rgba(200, 135, 69, 0.14);
+  color: #9e5f20;
+  font-family: var(--font-display);
+  font-size: 0.62rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.social-card:hover .social-role-badge {
+  background-color: rgba(200, 135, 69, 0.22);
+  color: var(--color-copper-light);
+}
+
+.social-card-multi:hover .social-role-badge {
+  background-color: rgba(200, 135, 69, 0.14);
+  color: #9e5f20;
 }
 
 .social-icon-wrap {

@@ -139,9 +139,15 @@ export default function ContactSection() {
           ))}
         </div>
 
-        {/* Social & Organization Links Row */}
+        {/* My Personal Brand & Developer Profile */}
         <div className="social-section-block">
-          <span className="social-section-label">Channels &amp; Organizations</span>
+          <div className="social-section-header">
+            <span className="social-section-label">My Personal Brand</span>
+            <p className="social-section-sub">
+              SenseiTube AI is my own YouTube channel and personal creative brand, alongside my
+              personal GitHub profile.
+            </p>
+          </div>
           <div className="social-grid" data-reveal-group>
             {SOCIAL_LINKS.map((item) =>
               item.youtubeHref ? (
@@ -154,30 +160,33 @@ export default function ContactSection() {
                     <span className="social-icon-wrap" aria-hidden="true">
                       <IconSocialById id={item.id} />
                     </span>
+                    {item.badge ? (
+                      <span className="social-role-badge">{item.badge}</span>
+                    ) : null}
                   </div>
                   <h3 className="social-label">{item.label}</h3>
                   <p className="social-handle">{item.handle}</p>
                   <p className="social-desc">{item.description}</p>
                   <div className="social-sub-links">
                     <a
-                      href={item.href}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="social-sub-link"
-                      aria-label={`${item.label} on Instagram (opens in a new tab)`}
-                    >
-                      <IconInstagram />
-                      <span>Instagram</span>
-                    </a>
-                    <a
                       href={item.youtubeHref}
                       target="_blank"
                       rel="noopener noreferrer"
                       className="social-sub-link"
-                      aria-label={`${item.label} on YouTube (opens in a new tab)`}
+                      aria-label={`${item.label} Personal YouTube Channel (opens in a new tab)`}
                     >
                       <IconYouTube />
                       <span>YouTube</span>
+                    </a>
+                    <a
+                      href={item.href}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="social-sub-link"
+                      aria-label={`${item.label} Personal Instagram (opens in a new tab)`}
+                    >
+                      <IconInstagram />
+                      <span>Instagram</span>
                     </a>
                   </div>
                 </article>
@@ -195,7 +204,12 @@ export default function ContactSection() {
                     <span className="social-icon-wrap" aria-hidden="true">
                       <IconSocialById id={item.id} />
                     </span>
-                    <IconArrowUpRight className="social-arrow" />
+                    <div className="social-card-top-right">
+                      {item.badge ? (
+                        <span className="social-role-badge">{item.badge}</span>
+                      ) : null}
+                      <IconArrowUpRight className="social-arrow" />
+                    </div>
                   </div>
                   <h3 className="social-label">{item.label}</h3>
                   <p className="social-handle">{item.handle}</p>

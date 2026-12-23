@@ -50,58 +50,42 @@ export const PROFILE = {
 
 export const SOCIAL_LINKS = [
   {
-    id: 'instagram',
-    label: 'Instagram',
-    handle: '@senseitubeai24',
+    id: 'senseitube',
+    badge: 'My Personal Brand',
+    label: 'SenseiTube AI',
+    handle: '@senseitubeai24 · Personal YouTube Channel & Brand',
     href: PROFILE.social.instagram,
-    description: 'Reels, edits & visual storytelling work',
-  },
-  {
-    id: 'youtube',
-    label: 'YouTube',
-    handle: 'SenseiTube Channel',
-    href: PROFILE.social.youtube,
-    description: 'Edited videos & creative showcases',
+    youtubeHref: PROFILE.social.youtube,
+    description:
+      'My own YouTube channel and personal creative brand for edited videos, reels, and visual storytelling.',
   },
   {
     id: 'github',
+    badge: 'Personal Profile',
     label: 'GitHub',
     handle: 'eightdimensions24-beep',
     href: PROFILE.social.github,
-    description: 'After Effects extensions & workflow tools',
-  },
-  {
-    id: 'baroda',
-    label: 'Baroda Chronicles',
-    handle: '@the.baroda.chronicles',
-    href: PROFILE.social.barodaChronicles,
-    youtubeHref: PROFILE.social.barodaChroniclesYoutube,
-    description: '6 months of video editing & social content',
-  },
-  {
-    id: 'lmp',
-    label: 'LMP Co-working Lounge',
-    handle: '@lmpco.working.lounge',
-    href: PROFILE.social.lmpCoworking,
-    description: 'Video editing & creative content',
+    description: 'My After Effects extensions and creative workflow tools.',
   },
 ];
 
 export const COMPANIES_WORKED_WITH = [
   {
     id: 'company-baroda-chronicles',
-    name: 'Baroda Chronicles',
-    area: 'Video Editing & Creative Social Media Content',
-    note: '6 months contributing video editing and social media content',
+    badge: 'Professional Work Experience',
+    name: 'The Baroda Chronicles',
+    area: 'Video Editing & Social Media Content',
+    note: 'Company where I worked professionally in video editing and social media content creation.',
     handle: '@the.baroda.chronicles',
     href: PROFILE.social.barodaChronicles,
     youtubeHref: PROFILE.social.barodaChroniclesYoutube,
   },
   {
     id: 'company-lmp-coworking',
+    badge: 'Professional Work Experience',
     name: 'LMP Co-working Lounge',
-    area: 'Organization Instagram Page',
-    note: 'Worked on content for this organization',
+    area: 'Video Editing & Social Media Content',
+    note: 'Company where I contributed professionally to video editing and social media content.',
     handle: '@lmpco.working.lounge',
     href: PROFILE.social.lmpCoworking,
   },
@@ -115,8 +99,8 @@ export const ABOUT_HIGHLIGHTS = [
   },
   {
     value: '06 Mo',
-    label: 'Baroda Chronicles',
-    note: 'Video editing & social media content',
+    label: 'The Baroda Chronicles',
+    note: 'Work experience · video editing & social content',
   },
   {
     value: 'Grade A+',
@@ -292,17 +276,17 @@ export const EXPERIENCE_TIMELINE = [
   {
     id: 'baroda-chronicles',
     index: '02',
-    organization: 'Baroda Chronicles',
+    organization: 'The Baroda Chronicles',
     role: 'Video Editing & Social Media Content',
     period: 'Approx. 6 Months',
-    duration: 'Company Experience',
+    duration: 'Professional Work Experience',
     summary:
-      'Contributed video editing and creative social media content for Baroda Chronicles over approximately six months, focusing on visual pacing and short-form storytelling.',
+      'Worked professionally in video editing and social media content creation for The Baroda Chronicles over approximately six months, focusing on visual pacing and short-form storytelling.',
     tags: ['Video Editing', 'Social Media Content', 'Short-Form Pacing'],
     link: PROFILE.social.barodaChronicles,
-    linkLabel: 'Instagram',
+    linkLabel: 'Official Instagram',
     youtubeLink: PROFILE.social.barodaChroniclesYoutube,
-    youtubeLinkLabel: 'YouTube',
+    youtubeLinkLabel: 'Official YouTube',
   },
 ];
 

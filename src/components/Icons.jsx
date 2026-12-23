@@ -375,6 +375,7 @@ export function IconSocialById({ id, ...props }) {
     case 'lmp':
       return <IconInstagram {...props} />;
     case 'youtube':
+    case 'senseitube':
       return <IconYouTube {...props} />;
     case 'github':
       return <IconGitHub {...props} />;

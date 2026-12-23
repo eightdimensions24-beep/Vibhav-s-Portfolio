@@ -46,7 +46,7 @@ export default function AboutSection() {
 
             <div className="about-paragraphs" data-reveal data-reveal-delay="0.08">
               <p>
-                During <strong>six months at Baroda Chronicles</strong>, I edited video
+                During <strong>six months of work experience at The Baroda Chronicles</strong>, I edited video
                 stories and creative social media content designed for pacing and viewer
                 engagement. I also completed my{' '}
                 <strong>Graphic Designing internship at TechnGlobal Private Limited</strong>{' '}

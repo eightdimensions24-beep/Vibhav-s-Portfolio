@@ -208,6 +208,17 @@
   gap: 1.5rem;
 }
 
+.companies-header {
+  display: grid;
+  gap: 0.45rem;
+}
+
+.companies-sub {
+  font-size: 0.88rem;
+  color: var(--color-grey-on-light);
+  max-width: 62ch;
+}
+
 .companies-grid {
   display: grid;
   gap: 1.25rem;
@@ -238,11 +249,33 @@
   color: var(--color-ivory);
 }
 
-.company-card-head {
+.company-card-top {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
-  gap: 0.75rem;
+  gap: 0.5rem 0.75rem;
+  margin-bottom: 0.25rem;
+}
+
+.company-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.24rem 0.65rem;
+  border-radius: var(--radius-pill);
+  background-color: rgba(200, 135, 69, 0.14);
+  color: #9e5f20;
+  font-family: var(--font-display);
+  font-size: 0.64rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  transition: background-color 0.25s ease, color 0.25s ease;
+}
+
+.company-card:hover .company-badge {
+  background-color: rgba(200, 135, 69, 0.22);
+  color: var(--color-copper-light);
 }
 
 .company-name {

@@ -137,6 +137,10 @@ export default function ExperienceSection() {
         <div className="companies-block" data-reveal-group>
           <div className="companies-header">
             <span className="eyebrow">Companies I&apos;ve Worked With</span>
+            <p className="companies-sub">
+              Organizations where I contributed professionally — links below point to each
+              company&apos;s official channels.
+            </p>
           </div>
           <div className="companies-grid">
             {COMPANIES_WORKED_WITH.map((org) => (
@@ -145,10 +149,11 @@ export default function ExperienceSection() {
                 className="company-card"
                 data-reveal-card
               >
-                <div className="company-card-head">
-                  <h3 className="company-name">{org.name}</h3>
+                <div className="company-card-top">
+                  <span className="company-badge">{org.badge}</span>
                   <span className="company-handle">{org.handle}</span>
                 </div>
+                <h3 className="company-name">{org.name}</h3>
                 <p className="company-area">{org.area}</p>
                 <p className="company-note">{org.note}</p>
                 <div className="company-card-foot">
@@ -157,11 +162,11 @@ export default function ExperienceSection() {
                     target="_blank"
                     rel="noopener noreferrer"
                     className="company-channel-link"
-                    aria-label={`${org.name} Instagram (opens in a new tab)`}
+                    aria-label={`${org.name} Official Instagram (opens in a new tab)`}
                     data-cursor="OPEN"
                   >
                     <IconInstagram />
-                    <span>Instagram</span>
+                    <span>Official Instagram</span>
                     <IconArrowUpRight className="company-arrow" />
                   </a>
                   {org.youtubeHref ? (
@@ -170,11 +175,11 @@ export default function ExperienceSection() {
                       target="_blank"
                       rel="noopener noreferrer"
                       className="company-channel-link"
-                      aria-label={`${org.name} YouTube Channel (opens in a new tab)`}
+                      aria-label={`${org.name} Official YouTube Channel (opens in a new tab)`}
                       data-cursor="OPEN"
                     >
                       <IconYouTube />
-                      <span>YouTube</span>
+                      <span>Official YouTube</span>
                       <IconArrowUpRight className="company-arrow" />
                     </a>
                   ) : null}
